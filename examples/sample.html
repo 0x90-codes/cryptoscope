@@ -13,6 +13,27 @@ p,small{color:#a5b1ba}details,nav{border-bottom:1px solid #30373c}summary,nav{di
 nav{color:#95a4ad;font-size:12px;text-transform:uppercase}details p{padding:0 10px 10px}
 .high{color:#ff827e}.medium{color:#ffc473}.none{color:#a5b1ba}code{color:#88dfc1}
 @media(max-width:680px){main{display:block}aside{padding:12px}article{padding:16px}summary,nav{font-size:12px;gap:6px}header{gap:6px}strong{width:100%}}
+/* Review sheet: one continuous list, with the selected artifact marked in the margin. */
+:root{color-scheme:dark}
+body{background:#131719;color:#eef0ed}
+header{border-top:3px solid #d49b54;background:#171c1f}
+strong,code{color:#f4bd78}
+button,input{border-radius:1px;background:transparent}
+aside{border-right:1px solid #354048}
+aside button{border:0;border-left:3px solid transparent}
+aside button.active{border-left-color:#f4bd78}
+article{padding-top:32px}
+h1{font:600 clamp(23px,3vw,38px)/1.15 system-ui;letter-spacing:-.04em}
+small{display:block;margin:10px 0 22px;font-size:13px}
+p,small,nav{color:#bbc6cc}
+code{display:block;border-block:1px solid #455055;padding:12px 0;white-space:pre-wrap}
+summary span:last-child{text-align:right}
+nav span:last-child{text-align:right}
+details[open]{background:#1c2429}
+details[open] summary{border-left:3px solid #f4bd78}
+details p{margin:0;padding:8px 14px 16px}
+:focus-visible{outline:2px solid #f4bd78;outline-offset:2px}
+@media(max-width:680px){header input{flex-basis:100%}aside{border:0;border-bottom:1px solid #354048}article{padding-top:16px}nav,summary{grid-template-columns:65px minmax(0,1fr) 74px;font-size:13px}summary span{min-width:0}}
 </style>
 <header><strong>CRYPTOSCOPE</strong><input type=search placeholder="Filter checks, status or severity" aria-label="Filter checks"><button id=download>Export JSON</button><button id=html>Export HTML</button></header>
 <main><aside></aside><article></article></main>
@@ -30,16 +51,16 @@ function show(r){
  add(a,'h1',r.target);add(a,'small',[r.format,r.architecture||'Architecture unknown',r.size+' bytes',r.baseline].join('  /  '));
  add(a,'p','SHA-256  '+r.sha256);
  add(a,'p','Direct dependencies  ·  '+(r.needed===null?'Unavailable':r.needed.join(', ')||'None listed'));
- add(a,'p','Declared settings only. Runtime behavior is unassessed.');
+ add(a,'p',r.profile_sha256?'Build declarations only. Runtime behavior is unassessed.':'No build profile supplied. All settings are unknown.');
  const count=s=>r.checks.filter(c=>c.severity===s||c.state===s).length;
  add(a,'code',count('high')+' high   /   '+count('medium')+' medium   /   '+count('unknown')+' unknown   /   '+count('match')+' matched');
  const n=add(a,'nav','');for(const t of ['Severity','Setting','Status'])add(n,'span',t);
  const rank=['high','medium','none'];
- const rows=r.checks.filter(c=>[c.field,c.state,c.severity].join(' ').includes($('input').value.trim().toLowerCase())).sort((a,b)=>rank.indexOf(a.severity)-rank.indexOf(b.severity));
+ const rows=r.checks.filter(c=>[c.field,c.field.replaceAll('_',' '),c.state,c.severity].join(' ').includes($('input').value.trim().toLowerCase())).sort((a,b)=>rank.indexOf(a.severity)-rank.indexOf(b.severity));
  if(!rows.length)add(a,'p','No matching checks.');
  for(const c of rows){
   const d=add(a,'details',''),s=add(d,'summary','');
-  add(s,'span',c.severity==='none'?'—':c.severity,c.severity);add(s,'span',c.field);add(s,'span',c.state);
+  add(s,'span',c.severity==='none'?'—':c.severity,c.severity);add(s,'span',c.field.replaceAll('_',' '));add(s,'span',c.state);
   add(d,'p','Declared   '+(c.declared??'unknown')+'   /   Expected   '+c.expected);
   add(d,'p',c.state==='match'?'Matches the declared baseline.':c.state==='unknown'?'Supply this setting in the build profile.':c.guidance);
  }
