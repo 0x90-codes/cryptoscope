@@ -1,0 +1,2554 @@
+{
+  "summary": {
+    "samples": 100,
+    "available": 100,
+    "agreement": 100,
+    "median_us": 121.5735,
+    "p95_us": 1236.496,
+    "python": "3.12.16",
+    "machine": "x86_64",
+    "readelf": "GNU readelf (GNU Binutils for Debian) 2.44"
+  },
+  "rows": [
+    {
+      "name": "JxrDecApp",
+      "sha256": "de8f7e2c78c3083cd5a9cc2ca9b9a4fde2a2a1ea5632c0d1ca44c439e7133c50",
+      "size": 26936,
+      "observed": [
+        "libc.so.6",
+        "libjxrglue.so.0"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libjxrglue.so.0"
+      ],
+      "times_ns": [
+        167462,
+        222245,
+        207974,
+        167733,
+        83757,
+        74693,
+        73811
+      ]
+    },
+    {
+      "name": "JxrEncApp",
+      "sha256": "0f2dc3ccf06fa07b3bd3734562598def094857394651d375eb8fbe83a3bed15c",
+      "size": 28368,
+      "observed": [
+        "libc.so.6",
+        "libjxrglue.so.0"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libjxrglue.so.0"
+      ],
+      "times_ns": [
+        227333,
+        202976,
+        1857234,
+        184589,
+        121864,
+        1900458,
+        155485
+      ]
+    },
+    {
+      "name": "[",
+      "sha256": "651936c810ee52ee6868effe4bd22897c8d1e53a8fd83e984b60bb07c99c8361",
+      "size": 55720,
+      "observed": [
+        "libc.so.6"
+      ],
+      "reference": [
+        "libc.so.6"
+      ],
+      "times_ns": [
+        178059,
+        126941,
+        106991,
+        140832,
+        129185,
+        128104,
+        108834
+      ]
+    },
+    {
+      "name": "_gerbview.kiface",
+      "sha256": "637ab4e9201c3ad204f46f75afb3c9e939153944d920150622780c0b8de13ce3",
+      "size": 8291712,
+      "observed": [
+        "ld-linux-x86-64.so.2",
+        "libc.so.6",
+        "libcairo.so.2",
+        "libgcc_s.so.1",
+        "libgdk-3.so.0",
+        "libgit2.so.1.9",
+        "libglib-2.0.so.0",
+        "libgobject-2.0.so.0",
+        "libgtk-3.so.0",
+        "libkiapi.so.10.0.8",
+        "libkicommon.so.10.0.8",
+        "libkigal.so.10.0.8",
+        "libm.so.6",
+        "libpoppler-glib.so.8",
+        "libprotobuf.so.32",
+        "libstdc++.so.6",
+        "libwayland-client.so.0",
+        "libwx_baseu-3.2.so.0",
+        "libwx_baseu_net-3.2.so.0",
+        "libwx_gtk3u_aui-3.2.so.0",
+        "libwx_gtk3u_core-3.2.so.0",
+        "libwx_gtk3u_html-3.2.so.0",
+        "libwx_gtk3u_propgrid-3.2.so.0",
+        "libwx_gtk3u_stc-3.2.so.0"
+      ],
+      "reference": [
+        "ld-linux-x86-64.so.2",
+        "libc.so.6",
+        "libcairo.so.2",
+        "libgcc_s.so.1",
+        "libgdk-3.so.0",
+        "libgit2.so.1.9",
+        "libglib-2.0.so.0",
+        "libgobject-2.0.so.0",
+        "libgtk-3.so.0",
+        "libkiapi.so.10.0.8",
+        "libkicommon.so.10.0.8",
+        "libkigal.so.10.0.8",
+        "libm.so.6",
+        "libpoppler-glib.so.8",
+        "libprotobuf.so.32",
+        "libstdc++.so.6",
+        "libwayland-client.so.0",
+        "libwx_baseu-3.2.so.0",
+        "libwx_baseu_net-3.2.so.0",
+        "libwx_gtk3u_aui-3.2.so.0",
+        "libwx_gtk3u_core-3.2.so.0",
+        "libwx_gtk3u_html-3.2.so.0",
+        "libwx_gtk3u_propgrid-3.2.so.0",
+        "libwx_gtk3u_stc-3.2.so.0"
+      ],
+      "times_ns": [
+        8993486,
+        7999035,
+        7882749,
+        7728847,
+        10066715,
+        7994377,
+        7807896
+      ]
+    },
+    {
+      "name": "_kipython.kiface",
+      "sha256": "8b812ea279db64ddec80793c8493fa3fbf19e7bc021b277d0e4e58c055e18316",
+      "size": 3490208,
+      "observed": [
+        "libc.so.6",
+        "libgcc_s.so.1",
+        "libgdk-3.so.0",
+        "libgit2.so.1.9",
+        "libglib-2.0.so.0",
+        "libgobject-2.0.so.0",
+        "libgtk-3.so.0",
+        "libkicommon.so.10.0.8",
+        "libkigal.so.10.0.8",
+        "libm.so.6",
+        "libpython3.13.so.1.0",
+        "libstdc++.so.6",
+        "libwayland-client.so.0",
+        "libwx_baseu-3.2.so.0",
+        "libwx_baseu_net-3.2.so.0",
+        "libwx_gtk3u_aui-3.2.so.0",
+        "libwx_gtk3u_core-3.2.so.0",
+        "libwx_gtk3u_html-3.2.so.0",
+        "libwx_gtk3u_propgrid-3.2.so.0",
+        "libwx_gtk3u_stc-3.2.so.0"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libgcc_s.so.1",
+        "libgdk-3.so.0",
+        "libgit2.so.1.9",
+        "libglib-2.0.so.0",
+        "libgobject-2.0.so.0",
+        "libgtk-3.so.0",
+        "libkicommon.so.10.0.8",
+        "libkigal.so.10.0.8",
+        "libm.so.6",
+        "libpython3.13.so.1.0",
+        "libstdc++.so.6",
+        "libwayland-client.so.0",
+        "libwx_baseu-3.2.so.0",
+        "libwx_baseu_net-3.2.so.0",
+        "libwx_gtk3u_aui-3.2.so.0",
+        "libwx_gtk3u_core-3.2.so.0",
+        "libwx_gtk3u_html-3.2.so.0",
+        "libwx_gtk3u_propgrid-3.2.so.0",
+        "libwx_gtk3u_stc-3.2.so.0"
+      ],
+      "times_ns": [
+        3468365,
+        3643310,
+        6277296,
+        3344678,
+        3353983,
+        6844221,
+        3266771
+      ]
+    },
+    {
+      "name": "_pcb_calculator.kiface",
+      "sha256": "5571a6eaa0a1c07574255c8100535617aee507a8c943d91cdc8ef957c8e148d1",
+      "size": 6708584,
+      "observed": [
+        "ld-linux-x86-64.so.2",
+        "libc.so.6",
+        "libgcc_s.so.1",
+        "libgdk-3.so.0",
+        "libgit2.so.1.9",
+        "libglib-2.0.so.0",
+        "libgobject-2.0.so.0",
+        "libgtk-3.so.0",
+        "libkicommon.so.10.0.8",
+        "libkigal.so.10.0.8",
+        "libm.so.6",
+        "libstdc++.so.6",
+        "libwayland-client.so.0",
+        "libwx_baseu-3.2.so.0",
+        "libwx_baseu_net-3.2.so.0",
+        "libwx_gtk3u_aui-3.2.so.0",
+        "libwx_gtk3u_core-3.2.so.0",
+        "libwx_gtk3u_html-3.2.so.0",
+        "libwx_gtk3u_propgrid-3.2.so.0",
+        "libwx_gtk3u_stc-3.2.so.0"
+      ],
+      "reference": [
+        "ld-linux-x86-64.so.2",
+        "libc.so.6",
+        "libgcc_s.so.1",
+        "libgdk-3.so.0",
+        "libgit2.so.1.9",
+        "libglib-2.0.so.0",
+        "libgobject-2.0.so.0",
+        "libgtk-3.so.0",
+        "libkicommon.so.10.0.8",
+        "libkigal.so.10.0.8",
+        "libm.so.6",
+        "libstdc++.so.6",
+        "libwayland-client.so.0",
+        "libwx_baseu-3.2.so.0",
+        "libwx_baseu_net-3.2.so.0",
+        "libwx_gtk3u_aui-3.2.so.0",
+        "libwx_gtk3u_core-3.2.so.0",
+        "libwx_gtk3u_html-3.2.so.0",
+        "libwx_gtk3u_propgrid-3.2.so.0",
+        "libwx_gtk3u_stc-3.2.so.0"
+      ],
+      "times_ns": [
+        10493099,
+        6655056,
+        6338748,
+        6038275,
+        5932324,
+        5861208,
+        6098205
+      ]
+    },
+    {
+      "name": "_pl_editor.kiface",
+      "sha256": "b1cfcdcc89077ffff94510560fee9bcc95ff2b9e81ee52abbdef011f9e3889f1",
+      "size": 7641904,
+      "observed": [
+        "ld-linux-x86-64.so.2",
+        "libc.so.6",
+        "libcairo.so.2",
+        "libgcc_s.so.1",
+        "libgdk-3.so.0",
+        "libgit2.so.1.9",
+        "libglib-2.0.so.0",
+        "libgobject-2.0.so.0",
+        "libgtk-3.so.0",
+        "libkiapi.so.10.0.8",
+        "libkicommon.so.10.0.8",
+        "libkigal.so.10.0.8",
+        "libm.so.6",
+        "libpoppler-glib.so.8",
+        "libprotobuf.so.32",
+        "libstdc++.so.6",
+        "libwayland-client.so.0",
+        "libwx_baseu-3.2.so.0",
+        "libwx_baseu_net-3.2.so.0",
+        "libwx_gtk3u_aui-3.2.so.0",
+        "libwx_gtk3u_core-3.2.so.0",
+        "libwx_gtk3u_html-3.2.so.0",
+        "libwx_gtk3u_propgrid-3.2.so.0",
+        "libwx_gtk3u_stc-3.2.so.0"
+      ],
+      "reference": [
+        "ld-linux-x86-64.so.2",
+        "libc.so.6",
+        "libcairo.so.2",
+        "libgcc_s.so.1",
+        "libgdk-3.so.0",
+        "libgit2.so.1.9",
+        "libglib-2.0.so.0",
+        "libgobject-2.0.so.0",
+        "libgtk-3.so.0",
+        "libkiapi.so.10.0.8",
+        "libkicommon.so.10.0.8",
+        "libkigal.so.10.0.8",
+        "libm.so.6",
+        "libpoppler-glib.so.8",
+        "libprotobuf.so.32",
+        "libstdc++.so.6",
+        "libwayland-client.so.0",
+        "libwx_baseu-3.2.so.0",
+        "libwx_baseu_net-3.2.so.0",
+        "libwx_gtk3u_aui-3.2.so.0",
+        "libwx_gtk3u_core-3.2.so.0",
+        "libwx_gtk3u_html-3.2.so.0",
+        "libwx_gtk3u_propgrid-3.2.so.0",
+        "libwx_gtk3u_stc-3.2.so.0"
+      ],
+      "times_ns": [
+        10655945,
+        11037060,
+        7356605,
+        7616107,
+        13367147,
+        12578126,
+        9074378
+      ]
+    },
+    {
+      "name": "acyclic",
+      "sha256": "4e6038b94fc991844d2d185627c0375548b5bfa9d77eb3ef09d58f687d295e61",
+      "size": 14816,
+      "observed": [
+        "libc.so.6",
+        "libcgraph.so.6"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libcgraph.so.6"
+      ],
+      "times_ns": [
+        168274,
+        88814,
+        108664,
+        75074,
+        395647,
+        110086,
+        72479
+      ]
+    },
+    {
+      "name": "afm2pl",
+      "sha256": "29d33cea2aa6bbefb6a904764af413aafa3ab3b1b6c987b84dac6ed3c4f2d418",
+      "size": 39584,
+      "observed": [
+        "libc.so.6",
+        "libkpathsea.so.6",
+        "libm.so.6"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libkpathsea.so.6",
+        "libm.so.6"
+      ],
+      "times_ns": [
+        189106,
+        177188,
+        104037,
+        92490,
+        85609,
+        82354,
+        196267
+      ]
+    },
+    {
+      "name": "afm2tfm",
+      "sha256": "b207225dc56ff1d8a020da22eb8b6659c79af0eb500e5b83119ee390fff33dd4",
+      "size": 54248,
+      "observed": [
+        "libc.so.6",
+        "libkpathsea.so.6",
+        "libm.so.6"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libkpathsea.so.6",
+        "libm.so.6"
+      ],
+      "times_ns": [
+        186161,
+        152019,
+        109956,
+        123386,
+        103837,
+        98339,
+        94953
+      ]
+    },
+    {
+      "name": "aleph",
+      "sha256": "37e8f42c21495026425affa664b1f5c3982a3b536d8d9c1b2b51eaa4273c9a06",
+      "size": 565016,
+      "observed": [
+        "libc.so.6",
+        "libkpathsea.so.6"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libkpathsea.so.6"
+      ],
+      "times_ns": [
+        648409,
+        606996,
+        615258,
+        603511,
+        548749,
+        568829,
+        565614
+      ]
+    },
+    {
+      "name": "ambiguous_words",
+      "sha256": "6428fdfcd877d2b2e12e58ebc330cf31a43172f413fd15246306931ffc9a880f",
+      "size": 18760,
+      "observed": [
+        "libc.so.6",
+        "libgcc_s.so.1",
+        "libstdc++.so.6",
+        "libtesseract.so.5"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libgcc_s.so.1",
+        "libstdc++.so.6",
+        "libtesseract.so.5"
+      ],
+      "times_ns": [
+        298551,
+        103145,
+        76926,
+        90467,
+        109014,
+        103085,
+        161283
+      ]
+    },
+    {
+      "name": "appres",
+      "sha256": "e97c867362e8d2cde14a034353b6cf62963fbc0e183a34a659ea1866f9dfbe33",
+      "size": 14792,
+      "observed": [
+        "libX11.so.6",
+        "libXt.so.6",
+        "libc.so.6"
+      ],
+      "reference": [
+        "libX11.so.6",
+        "libXt.so.6",
+        "libc.so.6"
+      ],
+      "times_ns": [
+        145509,
+        109525,
+        100662,
+        94202,
+        92539,
+        113411,
+        92270
+      ]
+    },
+    {
+      "name": "apt",
+      "sha256": "9d5c615a969d3fa27432d6d367486f6f06b8d11f83cf4c64da165387fa39cad9",
+      "size": 18752,
+      "observed": [
+        "libapt-pkg.so.7.0",
+        "libapt-private.so.0.0",
+        "libc.so.6",
+        "libgcc_s.so.1",
+        "libstdc++.so.6"
+      ],
+      "reference": [
+        "libapt-pkg.so.7.0",
+        "libapt-private.so.0.0",
+        "libc.so.6",
+        "libgcc_s.so.1",
+        "libstdc++.so.6"
+      ],
+      "times_ns": [
+        166972,
+        150337,
+        112780,
+        99060,
+        96576,
+        99570,
+        93521
+      ]
+    },
+    {
+      "name": "apt-cache",
+      "sha256": "b8fffaf4fd662ba887bc67d63d2f77490e8c33931090770e07698ae8a4df2f52",
+      "size": 92552,
+      "observed": [
+        "libapt-pkg.so.7.0",
+        "libapt-private.so.0.0",
+        "libc.so.6",
+        "libgcc_s.so.1",
+        "libstdc++.so.6"
+      ],
+      "reference": [
+        "libapt-pkg.so.7.0",
+        "libapt-private.so.0.0",
+        "libc.so.6",
+        "libgcc_s.so.1",
+        "libstdc++.so.6"
+      ],
+      "times_ns": [
+        228485,
+        182765,
+        168885,
+        169115,
+        186792,
+        166802,
+        252321
+      ]
+    },
+    {
+      "name": "apt-cdrom",
+      "sha256": "cc49e414ed6db9417918d0ac6f50ccf3b5be8a0bdab7aac614d1df976e9bb720",
+      "size": 27016,
+      "observed": [
+        "libapt-pkg.so.7.0",
+        "libapt-private.so.0.0",
+        "libc.so.6",
+        "libgcc_s.so.1",
+        "libstdc++.so.6"
+      ],
+      "reference": [
+        "libapt-pkg.so.7.0",
+        "libapt-private.so.0.0",
+        "libc.so.6",
+        "libgcc_s.so.1",
+        "libstdc++.so.6"
+      ],
+      "times_ns": [
+        210488,
+        144758,
+        115694,
+        107662,
+        111117,
+        106030,
+        102494
+      ]
+    },
+    {
+      "name": "apt-config",
+      "sha256": "a1175fcf1318063cc60e71902fa9473760eac2bcbdf65557fc8b99543a8e2d88",
+      "size": 31040,
+      "observed": [
+        "libapt-pkg.so.7.0",
+        "libapt-private.so.0.0",
+        "libc.so.6",
+        "libgcc_s.so.1",
+        "libstdc++.so.6"
+      ],
+      "reference": [
+        "libapt-pkg.so.7.0",
+        "libapt-private.so.0.0",
+        "libc.so.6",
+        "libgcc_s.so.1",
+        "libstdc++.so.6"
+      ],
+      "times_ns": [
+        197889,
+        104137,
+        85059,
+        80912,
+        77808,
+        76626,
+        74983
+      ]
+    },
+    {
+      "name": "apt-get",
+      "sha256": "67072be139e90c73ed25007ac92f0525909a7c6d6829aecc2ceff86f9568f98b",
+      "size": 59784,
+      "observed": [
+        "libapt-pkg.so.7.0",
+        "libapt-private.so.0.0",
+        "libc.so.6",
+        "libgcc_s.so.1",
+        "libstdc++.so.6"
+      ],
+      "reference": [
+        "libapt-pkg.so.7.0",
+        "libapt-private.so.0.0",
+        "libc.so.6",
+        "libgcc_s.so.1",
+        "libstdc++.so.6"
+      ],
+      "times_ns": [
+        172761,
+        122375,
+        108023,
+        105879,
+        148163,
+        272201,
+        136096
+      ]
+    },
+    {
+      "name": "apt-mark",
+      "sha256": "96f78bd8d768767f4ef78d85545f4e29d50a4754a658437e92d649ae4259c08d",
+      "size": 63880,
+      "observed": [
+        "libapt-pkg.so.7.0",
+        "libapt-private.so.0.0",
+        "libc.so.6",
+        "libgcc_s.so.1",
+        "libstdc++.so.6"
+      ],
+      "reference": [
+        "libapt-pkg.so.7.0",
+        "libapt-private.so.0.0",
+        "libc.so.6",
+        "libgcc_s.so.1",
+        "libstdc++.so.6"
+      ],
+      "times_ns": [
+        178719,
+        144168,
+        120201,
+        106641,
+        109685,
+        106010,
+        106891
+      ]
+    },
+    {
+      "name": "arch",
+      "sha256": "9f3fa72b7825161777148334134fb9e532207b48a33ea6924818261f6654ff24",
+      "size": 43464,
+      "observed": [
+        "libc.so.6"
+      ],
+      "reference": [
+        "libc.so.6"
+      ],
+      "times_ns": [
+        268115,
+        116286,
+        94092,
+        90177,
+        84938,
+        85439,
+        86120
+      ]
+    },
+    {
+      "name": "autosp",
+      "sha256": "0fe538fab2a0ee8ef8e61c4f7f1d0ca85598fadfa95de2bdd5c2cea98c5ac6b5",
+      "size": 51456,
+      "observed": [
+        "libc.so.6"
+      ],
+      "reference": [
+        "libc.so.6"
+      ],
+      "times_ns": [
+        191639,
+        109996,
+        99090,
+        93351,
+        94403,
+        91608,
+        92329
+      ]
+    },
+    {
+      "name": "axohelp",
+      "sha256": "474acb5e2bd3443c2271347a6f1ced731e3a5eb82dbbf5414245ebcbff44b1a3",
+      "size": 82080,
+      "observed": [
+        "libc.so.6",
+        "libm.so.6"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libm.so.6"
+      ],
+      "times_ns": [
+        201874,
+        195245,
+        138138,
+        151369,
+        175495,
+        159570,
+        152931
+      ]
+    },
+    {
+      "name": "b2sum",
+      "sha256": "cbbd175d4101467bb787ec205b6961626f8f1082bbe8b8c51cb5f2e82be2c407",
+      "size": 63944,
+      "observed": [
+        "libc.so.6"
+      ],
+      "reference": [
+        "libc.so.6"
+      ],
+      "times_ns": [
+        252782,
+        144257,
+        117016,
+        103786,
+        103676,
+        197227,
+        125790
+      ]
+    },
+    {
+      "name": "base32",
+      "sha256": "8231d307e288c6a9d91428f23e7e770f2ba22caa9f57295e3263bfe358ecdeee",
+      "size": 47528,
+      "observed": [
+        "libc.so.6"
+      ],
+      "reference": [
+        "libc.so.6"
+      ],
+      "times_ns": [
+        167723,
+        124618,
+        157678,
+        106761,
+        90817,
+        90687,
+        87883
+      ]
+    },
+    {
+      "name": "base64",
+      "sha256": "d366e0e50248ffe77018b327e0af70707dfdcb8616a6f1f088535f17d677dcc6",
+      "size": 47528,
+      "observed": [
+        "libc.so.6"
+      ],
+      "reference": [
+        "libc.so.6"
+      ],
+      "times_ns": [
+        160492,
+        158529,
+        109035,
+        93932,
+        93321,
+        116465,
+        124988
+      ]
+    },
+    {
+      "name": "basename",
+      "sha256": "b4f6fa4b123e1c2e77964d803e5d80837c41b03c6cc870d1619cd3560193f7e1",
+      "size": 43432,
+      "observed": [
+        "libc.so.6"
+      ],
+      "reference": [
+        "libc.so.6"
+      ],
+      "times_ns": [
+        180422,
+        135955,
+        119740,
+        116195,
+        114213,
+        116937,
+        135945
+      ]
+    },
+    {
+      "name": "basenc",
+      "sha256": "e7efc17c3f04412e65ef1fdfaa9491a365a8264ac71bbfed95b04078d68bc0a5",
+      "size": 59816,
+      "observed": [
+        "libc.so.6"
+      ],
+      "reference": [
+        "libc.so.6"
+      ],
+      "times_ns": [
+        195855,
+        166602,
+        144478,
+        128854,
+        131960,
+        126721,
+        129505
+      ]
+    },
+    {
+      "name": "bash",
+      "sha256": "223fe8564b60636bc738b6178d3ba9a50ef7d791266b0efae6363bb716e4c47f",
+      "size": 1298416,
+      "observed": [
+        "libc.so.6",
+        "libtinfo.so.6"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libtinfo.so.6"
+      ],
+      "times_ns": [
+        1304339,
+        1266001,
+        1236496,
+        1197377,
+        1265370,
+        1232580,
+        1188594
+      ]
+    },
+    {
+      "name": "bcomps",
+      "sha256": "7df2832b047fe92c67171ad3f21d129e6f201a9098e0d3ba30a0a09570e545d8",
+      "size": 23168,
+      "observed": [
+        "libc.so.6",
+        "libcgraph.so.6"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libcgraph.so.6"
+      ],
+      "times_ns": [
+        175726,
+        180692,
+        83676,
+        73330,
+        71508,
+        68804,
+        66130
+      ]
+    },
+    {
+      "name": "bdftopcf",
+      "sha256": "94e3b06469cbfb2d8d82fe1e93b9d92ffb2c4f584fc0d6ff8e5a4728a464385e",
+      "size": 43672,
+      "observed": [
+        "libc.so.6"
+      ],
+      "reference": [
+        "libc.so.6"
+      ],
+      "times_ns": [
+        200293,
+        119380,
+        96175,
+        90837,
+        85329,
+        86541,
+        83166
+      ]
+    },
+    {
+      "name": "bdftruncate",
+      "sha256": "695546ae8733911f07927da334c9d1abd5edae03d937083f74e70e194ccef1a8",
+      "size": 14792,
+      "observed": [
+        "libc.so.6"
+      ],
+      "reference": [
+        "libc.so.6"
+      ],
+      "times_ns": [
+        183637,
+        83676,
+        69555,
+        62104,
+        58268,
+        60602,
+        60261
+      ]
+    },
+    {
+      "name": "bibtex.original",
+      "sha256": "49a89e493c2604e33fea9a44d580927def644f763a87db3f2f96b3afbce71d18",
+      "size": 129352,
+      "observed": [
+        "libc.so.6",
+        "libkpathsea.so.6"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libkpathsea.so.6"
+      ],
+      "times_ns": [
+        245350,
+        207102,
+        172550,
+        252651,
+        183977,
+        164128,
+        221464
+      ]
+    },
+    {
+      "name": "bibtex8",
+      "sha256": "44bdc2afa5e5358c0e48f9fe84507d9b879d2f4de6f66f584c74359969d88316",
+      "size": 146304,
+      "observed": [
+        "libc.so.6",
+        "libkpathsea.so.6"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libkpathsea.so.6"
+      ],
+      "times_ns": [
+        240914,
+        214754,
+        182306,
+        172550,
+        172740,
+        169406,
+        189135
+      ]
+    },
+    {
+      "name": "bibtexu",
+      "sha256": "1bb0ac8f6091ec9b8e29483891bda9265ef66faf9de705d6326496d88f1837fb",
+      "size": 162656,
+      "observed": [
+        "libc.so.6",
+        "libicui18n.so.76",
+        "libicuuc.so.76",
+        "libkpathsea.so.6"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libicui18n.so.76",
+        "libicuuc.so.76",
+        "libkpathsea.so.6"
+      ],
+      "times_ns": [
+        262196,
+        230528,
+        197899,
+        189837,
+        209747,
+        193613,
+        214574
+      ]
+    },
+    {
+      "name": "bitmap2component",
+      "sha256": "62ca783c0ee265fec6e0dc95d158526626b3eb1c09dd21ae3aa44297640046a6",
+      "size": 4899328,
+      "observed": [
+        "ld-linux-x86-64.so.2",
+        "libc.so.6",
+        "libgcc_s.so.1",
+        "libgdk-3.so.0",
+        "libgio-2.0.so.0",
+        "libgit2.so.1.9",
+        "libglib-2.0.so.0",
+        "libgobject-2.0.so.0",
+        "libgtk-3.so.0",
+        "libkicommon.so.10.0.8",
+        "libkigal.so.10.0.8",
+        "libm.so.6",
+        "libstdc++.so.6",
+        "libwayland-client.so.0",
+        "libwx_baseu-3.2.so.0",
+        "libwx_baseu_net-3.2.so.0",
+        "libwx_gtk3u_aui-3.2.so.0",
+        "libwx_gtk3u_core-3.2.so.0",
+        "libwx_gtk3u_html-3.2.so.0",
+        "libwx_gtk3u_propgrid-3.2.so.0",
+        "libwx_gtk3u_stc-3.2.so.0"
+      ],
+      "reference": [
+        "ld-linux-x86-64.so.2",
+        "libc.so.6",
+        "libgcc_s.so.1",
+        "libgdk-3.so.0",
+        "libgio-2.0.so.0",
+        "libgit2.so.1.9",
+        "libglib-2.0.so.0",
+        "libgobject-2.0.so.0",
+        "libgtk-3.so.0",
+        "libkicommon.so.10.0.8",
+        "libkigal.so.10.0.8",
+        "libm.so.6",
+        "libstdc++.so.6",
+        "libwayland-client.so.0",
+        "libwx_baseu-3.2.so.0",
+        "libwx_baseu_net-3.2.so.0",
+        "libwx_gtk3u_aui-3.2.so.0",
+        "libwx_gtk3u_core-3.2.so.0",
+        "libwx_gtk3u_html-3.2.so.0",
+        "libwx_gtk3u_propgrid-3.2.so.0",
+        "libwx_gtk3u_stc-3.2.so.0"
+      ],
+      "times_ns": [
+        4976061,
+        4736039,
+        4628316,
+        4457599,
+        4444609,
+        4421554,
+        4405320
+      ]
+    },
+    {
+      "name": "blender-thumbnailer",
+      "sha256": "c18a17840484bb23cf22f8c112509a1750a076036d8f5cc24f88f97877e58902",
+      "size": 131296,
+      "observed": [
+        "ld-linux-x86-64.so.2",
+        "libc.so.6",
+        "libgcc_s.so.1",
+        "libstdc++.so.6",
+        "libz.so.1",
+        "libzstd.so.1"
+      ],
+      "reference": [
+        "ld-linux-x86-64.so.2",
+        "libc.so.6",
+        "libgcc_s.so.1",
+        "libstdc++.so.6",
+        "libz.so.1",
+        "libzstd.so.1"
+      ],
+      "times_ns": [
+        264009,
+        212340,
+        183056,
+        172932,
+        234614,
+        187463,
+        172620
+      ]
+    },
+    {
+      "name": "breeze-settings6",
+      "sha256": "0d5279697bb64f1eeddc68897b23ab2c381ebafade19f59c42ffc0c84095db38",
+      "size": 18832,
+      "observed": [
+        "libKF6CoreAddons.so.6",
+        "libKF6I18n.so.6",
+        "libKF6KCMUtils.so.6",
+        "libQt6Core.so.6",
+        "libQt6Gui.so.6",
+        "libQt6Widgets.so.6",
+        "libc.so.6"
+      ],
+      "reference": [
+        "libKF6CoreAddons.so.6",
+        "libKF6I18n.so.6",
+        "libKF6KCMUtils.so.6",
+        "libQt6Core.so.6",
+        "libQt6Gui.so.6",
+        "libQt6Widgets.so.6",
+        "libc.so.6"
+      ],
+      "times_ns": [
+        136606,
+        90427,
+        105900,
+        71398,
+        70637,
+        68824,
+        119000
+      ]
+    },
+    {
+      "name": "busctl",
+      "sha256": "0ee119c8bf7d610d3d81adee23ddb7892656ce89cc4eccb4ce8e2032c4d001df",
+      "size": 100888,
+      "observed": [
+        "libc.so.6",
+        "libsystemd-shared-257.so"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libsystemd-shared-257.so"
+      ],
+      "times_ns": [
+        211740,
+        157899,
+        142716,
+        139911,
+        164308,
+        145930,
+        138519
+      ]
+    },
+    {
+      "name": "bwrap",
+      "sha256": "573236e5328ac2ebb08f59ae3a9805b4f8d12bdef14be8af4450d5463294985f",
+      "size": 80248,
+      "observed": [
+        "libc.so.6",
+        "libcap.so.2",
+        "libselinux.so.1"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libcap.so.2",
+        "libselinux.so.1"
+      ],
+      "times_ns": [
+        191689,
+        132580,
+        124297,
+        122826,
+        115925,
+        119891,
+        117277
+      ]
+    },
+    {
+      "name": "bzip2",
+      "sha256": "ef7b10842fa6846421d7219c7733cd6413c199dad422027286bd3d54cfac6f15",
+      "size": 39224,
+      "observed": [
+        "libbz2.so.1.0",
+        "libc.so.6"
+      ],
+      "reference": [
+        "libbz2.so.1.0",
+        "libc.so.6"
+      ],
+      "times_ns": [
+        196246,
+        106721,
+        86250,
+        81733,
+        82605,
+        82795,
+        150417
+      ]
+    },
+    {
+      "name": "bzip2recover",
+      "sha256": "452448d8b3ca863e0dd02d9e697dda66606c31d914c30152e9408f897de6b847",
+      "size": 14568,
+      "observed": [
+        "libc.so.6"
+      ],
+      "reference": [
+        "libc.so.6"
+      ],
+      "times_ns": [
+        123286,
+        95554,
+        67602,
+        60642,
+        63826,
+        58748,
+        58138
+      ]
+    },
+    {
+      "name": "cat",
+      "sha256": "8a5c20c3400a4058a487cd806111cc5138ef4d0fbc6714ff67c9432e38c2705a",
+      "size": 47592,
+      "observed": [
+        "libc.so.6"
+      ],
+      "reference": [
+        "libc.so.6"
+      ],
+      "times_ns": [
+        165209,
+        108824,
+        103075,
+        116756,
+        94783,
+        90888,
+        88524
+      ]
+    },
+    {
+      "name": "ccomps",
+      "sha256": "858de1c9f29474289c8efe678bf0214b61039337fd38ab5c55f9d5a0ba88ff4d",
+      "size": 27440,
+      "observed": [
+        "libc.so.6",
+        "libcgraph.so.6"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libcgraph.so.6"
+      ],
+      "times_ns": [
+        140382,
+        122405,
+        108254,
+        102284,
+        126961,
+        105880,
+        100111
+      ]
+    },
+    {
+      "name": "certutil",
+      "sha256": "815d8be06440a4dea3735ac102c7fedbcdb3b72d6ec32349431ac2cba55c19da",
+      "size": 207680,
+      "observed": [
+        "libc.so.6",
+        "libnspr4.so",
+        "libnss3.so",
+        "libnssutil3.so",
+        "libplc4.so",
+        "libplds4.so",
+        "libsmime3.so",
+        "libssl3.so"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libnspr4.so",
+        "libnss3.so",
+        "libnssutil3.so",
+        "libplc4.so",
+        "libplds4.so",
+        "libsmime3.so",
+        "libssl3.so"
+      ],
+      "times_ns": [
+        304180,
+        247834,
+        260533,
+        284389,
+        265791,
+        260964,
+        258000
+      ]
+    },
+    {
+      "name": "chage",
+      "sha256": "17fd8d11fc8da8d398ec100b11e7214b56ae72e7e52fd07acf51d2c7f3ea311c",
+      "size": 113848,
+      "observed": [
+        "libaudit.so.1",
+        "libbsd.so.0",
+        "libc.so.6",
+        "libselinux.so.1"
+      ],
+      "reference": [
+        "libaudit.so.1",
+        "libbsd.so.0",
+        "libc.so.6",
+        "libselinux.so.1"
+      ],
+      "times_ns": [
+        254575,
+        237819,
+        196357,
+        183197,
+        180412,
+        176536,
+        175775
+      ]
+    },
+    {
+      "name": "chcon",
+      "sha256": "63fac7249360003b9172bb8197ede3a743507e2897f77b48a716a7b8fc460ea5",
+      "size": 80296,
+      "observed": [
+        "libc.so.6",
+        "libselinux.so.1"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libselinux.so.1"
+      ],
+      "times_ns": [
+        257278,
+        145360,
+        125449,
+        119210,
+        168064,
+        128945,
+        118419
+      ]
+    },
+    {
+      "name": "chfn",
+      "sha256": "2371665d023ae96aadcd86c8b20020020e23afd441ae0290bbb9ceca84bddd48",
+      "size": 70888,
+      "observed": [
+        "libaudit.so.1",
+        "libbsd.so.0",
+        "libc.so.6",
+        "libpam.so.0",
+        "libpam_misc.so.0",
+        "libselinux.so.1"
+      ],
+      "reference": [
+        "libaudit.so.1",
+        "libbsd.so.0",
+        "libc.so.6",
+        "libpam.so.0",
+        "libpam_misc.so.0",
+        "libselinux.so.1"
+      ],
+      "times_ns": [
+        177438,
+        127001,
+        138639,
+        123557,
+        111949,
+        113151,
+        112089
+      ]
+    },
+    {
+      "name": "chgrp",
+      "sha256": "5bfe396a85590dbd250320ab63c0d033601f396e30d1b18f005f1a88aa96c9b4",
+      "size": 76232,
+      "observed": [
+        "libc.so.6"
+      ],
+      "reference": [
+        "libc.so.6"
+      ],
+      "times_ns": [
+        178700,
+        186331,
+        130688,
+        118028,
+        111719,
+        112180,
+        111859
+      ]
+    },
+    {
+      "name": "chkdvifont",
+      "sha256": "1807ed64ef3de5a8a346a09ae76420b7cd096971aa80e89e3fe40334c12b3ddf",
+      "size": 31600,
+      "observed": [
+        "libc.so.6"
+      ],
+      "reference": [
+        "libc.so.6"
+      ],
+      "times_ns": [
+        136135,
+        92269,
+        102295,
+        105630,
+        109535,
+        112990,
+        106030
+      ]
+    },
+    {
+      "name": "chktest",
+      "sha256": "33d6d5b9d41dded17369a3e90963d7e9c939168b79cd61da69678953f4d112ac",
+      "size": 80128,
+      "observed": [
+        "libc.so.6",
+        "libnspr4.so",
+        "libnssutil3.so",
+        "libplc4.so"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libnspr4.so",
+        "libnssutil3.so",
+        "libplc4.so"
+      ],
+      "times_ns": [
+        228295,
+        142955,
+        123246,
+        116966,
+        144217,
+        128634,
+        116336
+      ]
+    },
+    {
+      "name": "chmod",
+      "sha256": "7e37f672db75ae783260e7565d26218d25cebbc5a6d61118284c9719d246a90e",
+      "size": 72136,
+      "observed": [
+        "libc.so.6"
+      ],
+      "reference": [
+        "libc.so.6"
+      ],
+      "times_ns": [
+        190277,
+        141334,
+        118789,
+        112690,
+        107042,
+        184969,
+        121764
+      ]
+    },
+    {
+      "name": "choom",
+      "sha256": "fe71183d4a5c12b0cd8d5535741ba4de7e8f4aa0800f85a027ef639e8758e678",
+      "size": 55688,
+      "observed": [
+        "libc.so.6"
+      ],
+      "reference": [
+        "libc.so.6"
+      ],
+      "times_ns": [
+        160242,
+        114152,
+        97077,
+        96496,
+        118519,
+        108544,
+        96185
+      ]
+    },
+    {
+      "name": "chown",
+      "sha256": "22538ede9a6532d7c5db3c67c73bbcd68adc44a1ac99e09a2d739282aebff1ca",
+      "size": 76232,
+      "observed": [
+        "libc.so.6"
+      ],
+      "reference": [
+        "libc.so.6"
+      ],
+      "times_ns": [
+        180573,
+        127903,
+        144929,
+        119390,
+        114152,
+        208475,
+        129686
+      ]
+    },
+    {
+      "name": "chrt",
+      "sha256": "c01e7ed7374201e4cdf81b75fc0acf4ec3b0b1cf4a20d26ce5579c1bd32d17ec",
+      "size": 72072,
+      "observed": [
+        "libc.so.6"
+      ],
+      "reference": [
+        "libc.so.6"
+      ],
+      "times_ns": [
+        182715,
+        125680,
+        112199,
+        108083,
+        109445,
+        107343,
+        103947
+      ]
+    },
+    {
+      "name": "chsh",
+      "sha256": "cbe6de7973fadde66cd19f5da00640eafdfb8a70e83bee6e2f89d0c1b0bf548e",
+      "size": 52936,
+      "observed": [
+        "libaudit.so.1",
+        "libbsd.so.0",
+        "libc.so.6",
+        "libpam.so.0",
+        "libpam_misc.so.0",
+        "libselinux.so.1"
+      ],
+      "reference": [
+        "libaudit.so.1",
+        "libbsd.so.0",
+        "libc.so.6",
+        "libpam.so.0",
+        "libpam_misc.so.0",
+        "libselinux.so.1"
+      ],
+      "times_ns": [
+        188625,
+        139621,
+        108003,
+        103316,
+        101002,
+        100852,
+        146992
+      ]
+    },
+    {
+      "name": "cksum",
+      "sha256": "8d1f9a228917b56a039030d6715978075c4c4de161d6b578c35c299774689333",
+      "size": 137672,
+      "observed": [
+        "libc.so.6",
+        "libcrypto.so.3"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libcrypto.so.3"
+      ],
+      "times_ns": [
+        231389,
+        182606,
+        199321,
+        171438,
+        166952,
+        163928,
+        167433
+      ]
+    },
+    {
+      "name": "classifier_tester",
+      "sha256": "5fd92c54115c60ba9e5559c21ec6bb79ad6638be0196577c3ffdfc83d5dfdd91",
+      "size": 158144,
+      "observed": [
+        "libc.so.6",
+        "libgcc_s.so.1",
+        "libleptonica.so.6",
+        "libm.so.6",
+        "libstdc++.so.6",
+        "libtesseract.so.5"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libgcc_s.so.1",
+        "libleptonica.so.6",
+        "libm.so.6",
+        "libstdc++.so.6",
+        "libtesseract.so.5"
+      ],
+      "times_ns": [
+        284399,
+        249356,
+        227704,
+        224379,
+        222486,
+        213702,
+        232841
+      ]
+    },
+    {
+      "name": "clear",
+      "sha256": "08dc4c75944eca215ea2d1a333fed62a190e3c624eb41e35cd182bab0f1fa676",
+      "size": 14584,
+      "observed": [
+        "libc.so.6",
+        "libtinfo.so.6"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libtinfo.so.6"
+      ],
+      "times_ns": [
+        192992,
+        95815,
+        70987,
+        63956,
+        60331,
+        58018,
+        62444
+      ]
+    },
+    {
+      "name": "clear_console",
+      "sha256": "badc350244ab2cc267dd40fe72db6ef3c1bc5cf550033aedbbb407a1b634ef3b",
+      "size": 14488,
+      "observed": [
+        "libc.so.6",
+        "libtinfo.so.6"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libtinfo.so.6"
+      ],
+      "times_ns": [
+        140603,
+        80371,
+        64728,
+        61413,
+        62975,
+        59610,
+        57798
+      ]
+    },
+    {
+      "name": "cluster",
+      "sha256": "da7b78b69acc2e56bbf2a62d927225605f7878c280b4e9516917e6c330c5b47c",
+      "size": 582440,
+      "observed": [
+        "libc.so.6",
+        "libcgraph.so.6",
+        "libglib-2.0.so.0",
+        "libgts-0.7.so.5",
+        "liblab_gamut.so.1",
+        "libm.so.6"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libcgraph.so.6",
+        "libglib-2.0.so.0",
+        "libgts-0.7.so.5",
+        "liblab_gamut.so.1",
+        "libm.so.6"
+      ],
+      "times_ns": [
+        607917,
+        577782,
+        553075,
+        561097,
+        563090,
+        575088,
+        599465
+      ]
+    },
+    {
+      "name": "cmp",
+      "sha256": "751322036db972a763a66a5564b857707db53efedb6c96d12b19138bf0ec1b58",
+      "size": 56272,
+      "observed": [
+        "libc.so.6"
+      ],
+      "reference": [
+        "libc.so.6"
+      ],
+      "times_ns": [
+        159731,
+        114052,
+        122224,
+        135404,
+        126430,
+        145369,
+        126260
+      ]
+    },
+    {
+      "name": "cmsutil",
+      "sha256": "1765789c084b8becc11114aa19bc35a144ac7f1ce9e5e1a055de5a5243fe226c",
+      "size": 121272,
+      "observed": [
+        "libc.so.6",
+        "libnspr4.so",
+        "libnss3.so",
+        "libnssutil3.so",
+        "libplc4.so",
+        "libsmime3.so",
+        "libssl3.so"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libnspr4.so",
+        "libnss3.so",
+        "libnssutil3.so",
+        "libplc4.so",
+        "libsmime3.so",
+        "libssl3.so"
+      ],
+      "times_ns": [
+        314204,
+        229507,
+        204830,
+        195135,
+        191369,
+        259833,
+        196927
+      ]
+    },
+    {
+      "name": "cntraining",
+      "sha256": "fdf66e1465b55f43dbac159cf60d0ef090f0199f09e697010b8ffd4b5a34a7fb",
+      "size": 158144,
+      "observed": [
+        "libc.so.6",
+        "libgcc_s.so.1",
+        "libleptonica.so.6",
+        "libm.so.6",
+        "libstdc++.so.6",
+        "libtesseract.so.5"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libgcc_s.so.1",
+        "libleptonica.so.6",
+        "libm.so.6",
+        "libstdc++.so.6",
+        "libtesseract.so.5"
+      ],
+      "times_ns": [
+        314274,
+        221214,
+        194844,
+        240803,
+        201534,
+        187934,
+        182846
+      ]
+    },
+    {
+      "name": "combine_lang_model",
+      "sha256": "3d5e0fb258549bc45d3cf050c23a69dd77c9e6d5f470cdbe0a4c43afeac0d960",
+      "size": 129432,
+      "observed": [
+        "libc.so.6",
+        "libgcc_s.so.1",
+        "libicui18n.so.76",
+        "libicuuc.so.76",
+        "libstdc++.so.6",
+        "libtesseract.so.5"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libgcc_s.so.1",
+        "libicui18n.so.76",
+        "libicuuc.so.76",
+        "libstdc++.so.6",
+        "libtesseract.so.5"
+      ],
+      "times_ns": [
+        231119,
+        176436,
+        162826,
+        161424,
+        206402,
+        205820,
+        278280
+      ]
+    },
+    {
+      "name": "combine_tessdata",
+      "sha256": "6b5b5b204c18dd1c97f903dd03950a01b5eea4534ef32b073351fc5881182c68",
+      "size": 27032,
+      "observed": [
+        "libc.so.6",
+        "libgcc_s.so.1",
+        "libstdc++.so.6",
+        "libtesseract.so.5"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libgcc_s.so.1",
+        "libstdc++.so.6",
+        "libtesseract.so.5"
+      ],
+      "times_ns": [
+        185800,
+        137247,
+        113291,
+        109485,
+        113542,
+        112160,
+        108223
+      ]
+    },
+    {
+      "name": "comm",
+      "sha256": "bf9159463e1ca1e6acd94bd1f1762527c2e9168893f7b9a1bb654e47fb9adce7",
+      "size": 47560,
+      "observed": [
+        "libc.so.6"
+      ],
+      "reference": [
+        "libc.so.6"
+      ],
+      "times_ns": [
+        167723,
+        120983,
+        134774,
+        99340,
+        91428,
+        91257,
+        84818
+      ]
+    },
+    {
+      "name": "cp",
+      "sha256": "5a3a8808bab81a67c6ac578670f5608595f1569948d4dc7d7d604c1d08d596d9",
+      "size": 149960,
+      "observed": [
+        "libacl.so.1",
+        "libattr.so.1",
+        "libc.so.6",
+        "libselinux.so.1"
+      ],
+      "reference": [
+        "libacl.so.1",
+        "libattr.so.1",
+        "libc.so.6",
+        "libselinux.so.1"
+      ],
+      "times_ns": [
+        257188,
+        198640,
+        181334,
+        176356,
+        178749,
+        175104,
+        203948
+      ]
+    },
+    {
+      "name": "crlutil",
+      "sha256": "55d2d99ddef638c70ef403f71314399a34a2f4db25db1ed1c1f1c8a3f925ddbf",
+      "size": 133472,
+      "observed": [
+        "libc.so.6",
+        "libnspr4.so",
+        "libnss3.so",
+        "libnssutil3.so",
+        "libplc4.so",
+        "libplds4.so",
+        "libsmime3.so",
+        "libssl3.so"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libnspr4.so",
+        "libnss3.so",
+        "libnssutil3.so",
+        "libplc4.so",
+        "libplds4.so",
+        "libsmime3.so",
+        "libssl3.so"
+      ],
+      "times_ns": [
+        231349,
+        204449,
+        173061,
+        165890,
+        164197,
+        162024,
+        191649
+      ]
+    },
+    {
+      "name": "csplit",
+      "sha256": "6b492d1b227657b17c9f6fadf7eb75dac5fe804d9aadbc5e8e775c25f06ae8b7",
+      "size": 59848,
+      "observed": [
+        "libc.so.6"
+      ],
+      "reference": [
+        "libc.so.6"
+      ],
+      "times_ns": [
+        197749,
+        125510,
+        105269,
+        101213,
+        96776,
+        148113,
+        141133
+      ]
+    },
+    {
+      "name": "ctangle",
+      "sha256": "7b8daa8fe81b2657eee2b196df4d152dda4cd079647f23bbb37cd7ac2b9f5a93",
+      "size": 52136,
+      "observed": [
+        "libc.so.6",
+        "libkpathsea.so.6"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libkpathsea.so.6"
+      ],
+      "times_ns": [
+        180863,
+        139481,
+        128034,
+        150648,
+        130637,
+        120331,
+        119630
+      ]
+    },
+    {
+      "name": "ctie",
+      "sha256": "525f0f40d3780673775bfe56d1ffb941661017c484f59ecd29f30579ab07fd56",
+      "size": 18776,
+      "observed": [
+        "libc.so.6",
+        "libkpathsea.so.6"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libkpathsea.so.6"
+      ],
+      "times_ns": [
+        157518,
+        160452,
+        86090,
+        71338,
+        65899,
+        63235,
+        61673
+      ]
+    },
+    {
+      "name": "ctwill",
+      "sha256": "019af30441ea5695d3fe417030781f6b8360cff409278597426f81a97fba16bb",
+      "size": 105384,
+      "observed": [
+        "libc.so.6",
+        "libkpathsea.so.6"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libkpathsea.so.6"
+      ],
+      "times_ns": [
+        208354,
+        177938,
+        144338,
+        137578,
+        134603,
+        133952,
+        133351
+      ]
+    },
+    {
+      "name": "ctwill-refsort",
+      "sha256": "4a686bb1a8319bace6ccce4d6f1b36c74f30ea7b96e83ff66a681e6170d1766a",
+      "size": 14576,
+      "observed": [
+        "libc.so.6"
+      ],
+      "reference": [
+        "libc.so.6"
+      ],
+      "times_ns": [
+        135054,
+        79590,
+        64527,
+        60070,
+        58989,
+        59039,
+        60822
+      ]
+    },
+    {
+      "name": "ctwill-twinx",
+      "sha256": "eba4707b262c1baa98d49d5e0bfa76596cc7841e5d2def4f39dfa0eaedecfc3c",
+      "size": 14576,
+      "observed": [
+        "libc.so.6"
+      ],
+      "reference": [
+        "libc.so.6"
+      ],
+      "times_ns": [
+        119330,
+        73370,
+        62825,
+        87232,
+        67131,
+        60812,
+        58178
+      ]
+    },
+    {
+      "name": "curl",
+      "sha256": "52e9ceef96bd7c7dd4c2c9d8ac4c5f466c563dc0d16817720518b430da7a94b7",
+      "size": 321880,
+      "observed": [
+        "libc.so.6",
+        "libcurl.so.4",
+        "libz.so.1"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libcurl.so.4",
+        "libz.so.1"
+      ],
+      "times_ns": [
+        423058,
+        340805,
+        322727,
+        352312,
+        325452,
+        320053,
+        347214
+      ]
+    },
+    {
+      "name": "cut",
+      "sha256": "f7f5511ede2187fbb7646581470c84647d087fb87cb74836c0237b0943d3dbc2",
+      "size": 55752,
+      "observed": [
+        "libc.so.6"
+      ],
+      "reference": [
+        "libc.so.6"
+      ],
+      "times_ns": [
+        158910,
+        112710,
+        129555,
+        114232,
+        94472,
+        95864,
+        90897
+      ]
+    },
+    {
+      "name": "cweave",
+      "sha256": "080d03fba6657d31593d20816e988848c34d6ee40036bfc7261b4e1b134d4348",
+      "size": 101288,
+      "observed": [
+        "libc.so.6",
+        "libkpathsea.so.6"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libkpathsea.so.6"
+      ],
+      "times_ns": [
+        203477,
+        175675,
+        139921,
+        134593,
+        132199,
+        134213,
+        130858
+      ]
+    },
+    {
+      "name": "dash",
+      "sha256": "a6f559e00b69a4aa4d8cb607be18d9386c5aee55c509e2c075549dcf00e00fc7",
+      "size": 129736,
+      "observed": [
+        "libc.so.6"
+      ],
+      "reference": [
+        "libc.so.6"
+      ],
+      "times_ns": [
+        223076,
+        173021,
+        160382,
+        157067,
+        158079,
+        195516,
+        164999
+      ]
+    },
+    {
+      "name": "date",
+      "sha256": "c45e250696f9acab00814e8a0b21ce6666fe212a9e78a14f9917552546d7b389",
+      "size": 100808,
+      "observed": [
+        "libc.so.6"
+      ],
+      "reference": [
+        "libc.so.6"
+      ],
+      "times_ns": [
+        196627,
+        149175,
+        160993,
+        143357,
+        132310,
+        196937,
+        146922
+      ]
+    },
+    {
+      "name": "dawg2wordlist",
+      "sha256": "fef02e6c9bfa104106d1dd851dc6ac874466fae4420e2479e66644831af24018",
+      "size": 18840,
+      "observed": [
+        "libc.so.6",
+        "libgcc_s.so.1",
+        "libstdc++.so.6",
+        "libtesseract.so.5"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libgcc_s.so.1",
+        "libstdc++.so.6",
+        "libtesseract.so.5"
+      ],
+      "times_ns": [
+        134973,
+        82855,
+        93101,
+        73421,
+        71438,
+        66381,
+        65429
+      ]
+    },
+    {
+      "name": "dbus-cleanup-sockets",
+      "sha256": "bf7d665dc1796acd24230e51b62ea1b8ca311564609b43b803f7e1216b0a251d",
+      "size": 14560,
+      "observed": [
+        "libc.so.6"
+      ],
+      "reference": [
+        "libc.so.6"
+      ],
+      "times_ns": [
+        122134,
+        74703,
+        66380,
+        59239,
+        57176,
+        57847,
+        56586
+      ]
+    },
+    {
+      "name": "dbus-daemon",
+      "sha256": "73291f04265c697456b76c249b68e556a46fbf94689c2040edf874bd4ad469cb",
+      "size": 248408,
+      "observed": [
+        "libapparmor.so.1",
+        "libaudit.so.1",
+        "libc.so.6",
+        "libcap-ng.so.0",
+        "libdbus-1.so.3",
+        "libexpat.so.1",
+        "libselinux.so.1",
+        "libsystemd.so.0"
+      ],
+      "reference": [
+        "libapparmor.so.1",
+        "libaudit.so.1",
+        "libc.so.6",
+        "libcap-ng.so.0",
+        "libdbus-1.so.3",
+        "libexpat.so.1",
+        "libselinux.so.1",
+        "libsystemd.so.0"
+      ],
+      "times_ns": [
+        382186,
+        295667,
+        273693,
+        266392,
+        299783,
+        272181,
+        262886
+      ]
+    },
+    {
+      "name": "dbus-launch",
+      "sha256": "699bd922b5e55a7dce645f2177349ec9b32b0ae7d506b700c70f3e71ea5a4792",
+      "size": 30792,
+      "observed": [
+        "libX11.so.6",
+        "libc.so.6",
+        "libdbus-1.so.3"
+      ],
+      "reference": [
+        "libX11.so.6",
+        "libc.so.6",
+        "libdbus-1.so.3"
+      ],
+      "times_ns": [
+        173542,
+        100331,
+        79960,
+        77617,
+        74102,
+        74453,
+        77787
+      ]
+    },
+    {
+      "name": "dbus-monitor",
+      "sha256": "60eebf150ace8e92140e957d6540b1ddcc30296df99f3e65684c68302fd56cb9",
+      "size": 30952,
+      "observed": [
+        "libc.so.6",
+        "libdbus-1.so.3"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libdbus-1.so.3"
+      ],
+      "times_ns": [
+        138159,
+        88634,
+        106201,
+        79590,
+        75524,
+        75534,
+        73591
+      ]
+    },
+    {
+      "name": "dbus-run-session",
+      "sha256": "ff83f3cafab05e605d4dda543c09d3aed6f63d607d01a00d41b29b8372a3aa86",
+      "size": 14568,
+      "observed": [
+        "libc.so.6",
+        "libdbus-1.so.3"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libdbus-1.so.3"
+      ],
+      "times_ns": [
+        124859,
+        75094,
+        66751,
+        58849,
+        59380,
+        57517,
+        59470
+      ]
+    },
+    {
+      "name": "dbus-send",
+      "sha256": "dd34238264654c03a722e72dac2a039e7c8190f2b12b6c6462652696600130c1",
+      "size": 30944,
+      "observed": [
+        "libc.so.6",
+        "libdbus-1.so.3"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libdbus-1.so.3"
+      ],
+      "times_ns": [
+        138700,
+        91489,
+        78428,
+        78538,
+        73662,
+        72189,
+        71388
+      ]
+    },
+    {
+      "name": "dbus-update-activation-environment",
+      "sha256": "3daf82f57fc8276f35ec39c1ccbdd1b657184c59a462fcca85cdf80de9b4b64c",
+      "size": 14560,
+      "observed": [
+        "libc.so.6",
+        "libdbus-1.so.3"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libdbus-1.so.3"
+      ],
+      "times_ns": [
+        139150,
+        134523,
+        79981,
+        68914,
+        64928,
+        69064,
+        109746
+      ]
+    },
+    {
+      "name": "dbus-uuidgen",
+      "sha256": "5820add53ec53c9fa47091dcd93a48ec9f7efabcfe4de0b49be409697203d230",
+      "size": 14560,
+      "observed": [
+        "libc.so.6",
+        "libdbus-1.so.3"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libdbus-1.so.3"
+      ],
+      "times_ns": [
+        127112,
+        78699,
+        65168,
+        65488,
+        60972,
+        58218,
+        92620
+      ]
+    },
+    {
+      "name": "dd",
+      "sha256": "77df5e24d6c8bb5e1736d1e21eb5b25699ba5215a797ee029fcf234a637c1619",
+      "size": 76272,
+      "observed": [
+        "libc.so.6"
+      ],
+      "reference": [
+        "libc.so.6"
+      ],
+      "times_ns": [
+        172901,
+        129795,
+        115754,
+        111748,
+        112119,
+        135354,
+        120582
+      ]
+    },
+    {
+      "name": "derdump",
+      "sha256": "2c116524b66a165554632be3b4a80590edc62f03ad39270851da00629e427430",
+      "size": 100696,
+      "observed": [
+        "libc.so.6",
+        "libnspr4.so",
+        "libnss3.so",
+        "libnssutil3.so",
+        "libplc4.so",
+        "libsmime3.so",
+        "libssl3.so"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libnspr4.so",
+        "libnss3.so",
+        "libnssutil3.so",
+        "libplc4.so",
+        "libsmime3.so",
+        "libssl3.so"
+      ],
+      "times_ns": [
+        233132,
+        160562,
+        144628,
+        138169,
+        138289,
+        136146,
+        135485
+      ]
+    },
+    {
+      "name": "desktop-file-install",
+      "sha256": "5882921560ebdc580f952c5e33be8d9d466091c318efbe70d81df6c12000f227",
+      "size": 94640,
+      "observed": [
+        "libc.so.6",
+        "libgio-2.0.so.0",
+        "libglib-2.0.so.0"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libgio-2.0.so.0",
+        "libglib-2.0.so.0"
+      ],
+      "times_ns": [
+        255285,
+        156266,
+        135435,
+        130357,
+        189205,
+        143296,
+        129606
+      ]
+    },
+    {
+      "name": "desktop-file-validate",
+      "sha256": "75f2efa85a1fb7464ce6d6f433fa1d4aa334b402813121240c24e4b1e58d10be",
+      "size": 82640,
+      "observed": [
+        "libc.so.6",
+        "libgio-2.0.so.0",
+        "libglib-2.0.so.0"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libgio-2.0.so.0",
+        "libglib-2.0.so.0"
+      ],
+      "times_ns": [
+        189827,
+        161684,
+        127753,
+        121383,
+        120422,
+        117317,
+        118900
+      ]
+    },
+    {
+      "name": "detex",
+      "sha256": "571ab6ff658369947d4bb2397a58ffdecd29df2fc44486e8dc58c27400b9b693",
+      "size": 63744,
+      "observed": [
+        "libc.so.6",
+        "libkpathsea.so.6"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libkpathsea.so.6"
+      ],
+      "times_ns": [
+        209326,
+        122115,
+        108674,
+        103577,
+        99150,
+        101674,
+        100612
+      ]
+    },
+    {
+      "name": "devnag",
+      "sha256": "067677ad0af9c654a3bc29061038647a25acae1682078a95d36bbfdb7d176b0f",
+      "size": 45488,
+      "observed": [
+        "libc.so.6"
+      ],
+      "reference": [
+        "libc.so.6"
+      ],
+      "times_ns": [
+        165580,
+        103406,
+        88534,
+        87752,
+        85469,
+        83115,
+        85940
+      ]
+    },
+    {
+      "name": "df",
+      "sha256": "b0151157177079180b1e104c8c13962cf60dee40f8a415102aca57ac61998a69",
+      "size": 109488,
+      "observed": [
+        "libc.so.6"
+      ],
+      "reference": [
+        "libc.so.6"
+      ],
+      "times_ns": [
+        207874,
+        156707,
+        144358,
+        139721,
+        139892,
+        164749,
+        147232
+      ]
+    },
+    {
+      "name": "diff",
+      "sha256": "ae8ef59bc4039e56ce184b6cd55e87526aceb72940e2c16a88113b2ae745613b",
+      "size": 163440,
+      "observed": [
+        "libc.so.6"
+      ],
+      "reference": [
+        "libc.so.6"
+      ],
+      "times_ns": [
+        266543,
+        299552,
+        210007,
+        224298,
+        197738,
+        187162,
+        186892
+      ]
+    },
+    {
+      "name": "diff3",
+      "sha256": "f6ec23f585fe131b71f0b4f69cad3d7c6785e742a17fe22f417b46fef5535f07",
+      "size": 72848,
+      "observed": [
+        "libc.so.6"
+      ],
+      "reference": [
+        "libc.so.6"
+      ],
+      "times_ns": [
+        180883,
+        151919,
+        121884,
+        112670,
+        110026,
+        109024,
+        108134
+      ]
+    },
+    {
+      "name": "diffimg",
+      "sha256": "f41a3758bf333bb02583492064b8a5b7ba839524fc4d408f270e224a6cc28460",
+      "size": 14832,
+      "observed": [
+        "libc.so.6",
+        "libgd.so.3"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libgd.so.3"
+      ],
+      "times_ns": [
+        123216,
+        76886,
+        65309,
+        60111,
+        63516,
+        62905,
+        59921
+      ]
+    },
+    {
+      "name": "dijkstra",
+      "sha256": "6372fce06e56785d1eae4fca128ee85f652615a1f5dfa5b55d68bf181e98ad7e",
+      "size": 19104,
+      "observed": [
+        "libc.so.6",
+        "libcdt.so.5",
+        "libcgraph.so.6"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libcdt.so.5",
+        "libcgraph.so.6"
+      ],
+      "times_ns": [
+        127162,
+        83125,
+        68804,
+        64156,
+        63275,
+        93791,
+        67122
+      ]
+    },
+    {
+      "name": "dir",
+      "sha256": "8116c93774202ad783b0728842a5f7eea736503bb64956e3b8f0c700b7f76405",
+      "size": 158632,
+      "observed": [
+        "libc.so.6",
+        "libcap.so.2",
+        "libselinux.so.1"
+      ],
+      "reference": [
+        "libc.so.6",
+        "libcap.so.2",
+        "libselinux.so.1"
+      ],
+      "times_ns": [
+        247914,
+        229437,
+        196397,
+        184008,
+        180342,
+        182154,
+        201444
+      ]
+    }
+  ]
+}

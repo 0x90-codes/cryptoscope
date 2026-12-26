@@ -1,0 +1,141 @@
+{
+  "costs": {
+    "client": 5,
+    "worker": 4,
+    "codec": 5,
+    "agent": 4,
+    "index": 1,
+    "store": 1
+  },
+  "builds": {
+    "release-0000": {
+      "client": "647cbc9f4b8e5138c04f64f546519053b3f5665117df230e5f021826a5e95855",
+      "worker": "647cbc9f4b8e5138c04f64f546519053b3f5665117df230e5f021826a5e95855",
+      "codec": "647cbc9f4b8e5138c04f64f546519053b3f5665117df230e5f021826a5e95855",
+      "agent": "647cbc9f4b8e5138c04f64f546519053b3f5665117df230e5f021826a5e95855",
+      "index": "cbca1bfb4970cebc5c41c97345aaeaddfced2b1e23c4b95df9631cd163b6a528",
+      "store": "cbca1bfb4970cebc5c41c97345aaeaddfced2b1e23c4b95df9631cd163b6a528"
+    },
+    "release-0001": {
+      "client": "647cbc9f4b8e5138c04f64f546519053b3f5665117df230e5f021826a5e95855",
+      "worker": "647cbc9f4b8e5138c04f64f546519053b3f5665117df230e5f021826a5e95855",
+      "codec": "8234bac2babdaf59419515a7087451c87bec1b07f8c37051dfccf4806700a190",
+      "agent": "8234bac2babdaf59419515a7087451c87bec1b07f8c37051dfccf4806700a190",
+      "index": "cbca1bfb4970cebc5c41c97345aaeaddfced2b1e23c4b95df9631cd163b6a528",
+      "store": "cbca1bfb4970cebc5c41c97345aaeaddfced2b1e23c4b95df9631cd163b6a528"
+    },
+    "release-0010": {
+      "client": "647cbc9f4b8e5138c04f64f546519053b3f5665117df230e5f021826a5e95855",
+      "worker": "8234bac2babdaf59419515a7087451c87bec1b07f8c37051dfccf4806700a190",
+      "codec": "d7bbb42d7a967ec8da8403bc6bc14aa684d44a87c6055f1dbc6d535a68fdfdc3",
+      "agent": "647cbc9f4b8e5138c04f64f546519053b3f5665117df230e5f021826a5e95855",
+      "index": "cbca1bfb4970cebc5c41c97345aaeaddfced2b1e23c4b95df9631cd163b6a528",
+      "store": "8d7b3dc516c483c454372246d47edc274766a8b0e7382be4f948124a86adfe3d"
+    },
+    "release-0011": {
+      "client": "647cbc9f4b8e5138c04f64f546519053b3f5665117df230e5f021826a5e95855",
+      "worker": "8234bac2babdaf59419515a7087451c87bec1b07f8c37051dfccf4806700a190",
+      "codec": "ca28fda09bdeea044f9b82095e3af99284e0f2ed8ced4cfd8c37056372d97524",
+      "agent": "8234bac2babdaf59419515a7087451c87bec1b07f8c37051dfccf4806700a190",
+      "index": "cbca1bfb4970cebc5c41c97345aaeaddfced2b1e23c4b95df9631cd163b6a528",
+      "store": "8d7b3dc516c483c454372246d47edc274766a8b0e7382be4f948124a86adfe3d"
+    },
+    "release-0100": {
+      "client": "8234bac2babdaf59419515a7087451c87bec1b07f8c37051dfccf4806700a190",
+      "worker": "d7bbb42d7a967ec8da8403bc6bc14aa684d44a87c6055f1dbc6d535a68fdfdc3",
+      "codec": "647cbc9f4b8e5138c04f64f546519053b3f5665117df230e5f021826a5e95855",
+      "agent": "647cbc9f4b8e5138c04f64f546519053b3f5665117df230e5f021826a5e95855",
+      "index": "cbca1bfb4970cebc5c41c97345aaeaddfced2b1e23c4b95df9631cd163b6a528",
+      "store": "cbca1bfb4970cebc5c41c97345aaeaddfced2b1e23c4b95df9631cd163b6a528"
+    },
+    "release-0101": {
+      "client": "8234bac2babdaf59419515a7087451c87bec1b07f8c37051dfccf4806700a190",
+      "worker": "d7bbb42d7a967ec8da8403bc6bc14aa684d44a87c6055f1dbc6d535a68fdfdc3",
+      "codec": "8234bac2babdaf59419515a7087451c87bec1b07f8c37051dfccf4806700a190",
+      "agent": "8234bac2babdaf59419515a7087451c87bec1b07f8c37051dfccf4806700a190",
+      "index": "cbca1bfb4970cebc5c41c97345aaeaddfced2b1e23c4b95df9631cd163b6a528",
+      "store": "cbca1bfb4970cebc5c41c97345aaeaddfced2b1e23c4b95df9631cd163b6a528"
+    },
+    "release-0110": {
+      "client": "8234bac2babdaf59419515a7087451c87bec1b07f8c37051dfccf4806700a190",
+      "worker": "ca28fda09bdeea044f9b82095e3af99284e0f2ed8ced4cfd8c37056372d97524",
+      "codec": "d7bbb42d7a967ec8da8403bc6bc14aa684d44a87c6055f1dbc6d535a68fdfdc3",
+      "agent": "647cbc9f4b8e5138c04f64f546519053b3f5665117df230e5f021826a5e95855",
+      "index": "cbca1bfb4970cebc5c41c97345aaeaddfced2b1e23c4b95df9631cd163b6a528",
+      "store": "8d7b3dc516c483c454372246d47edc274766a8b0e7382be4f948124a86adfe3d"
+    },
+    "release-0111": {
+      "client": "8234bac2babdaf59419515a7087451c87bec1b07f8c37051dfccf4806700a190",
+      "worker": "ca28fda09bdeea044f9b82095e3af99284e0f2ed8ced4cfd8c37056372d97524",
+      "codec": "ca28fda09bdeea044f9b82095e3af99284e0f2ed8ced4cfd8c37056372d97524",
+      "agent": "8234bac2babdaf59419515a7087451c87bec1b07f8c37051dfccf4806700a190",
+      "index": "cbca1bfb4970cebc5c41c97345aaeaddfced2b1e23c4b95df9631cd163b6a528",
+      "store": "8d7b3dc516c483c454372246d47edc274766a8b0e7382be4f948124a86adfe3d"
+    },
+    "release-1000": {
+      "client": "d7bbb42d7a967ec8da8403bc6bc14aa684d44a87c6055f1dbc6d535a68fdfdc3",
+      "worker": "647cbc9f4b8e5138c04f64f546519053b3f5665117df230e5f021826a5e95855",
+      "codec": "647cbc9f4b8e5138c04f64f546519053b3f5665117df230e5f021826a5e95855",
+      "agent": "d7bbb42d7a967ec8da8403bc6bc14aa684d44a87c6055f1dbc6d535a68fdfdc3",
+      "index": "8d7b3dc516c483c454372246d47edc274766a8b0e7382be4f948124a86adfe3d",
+      "store": "cbca1bfb4970cebc5c41c97345aaeaddfced2b1e23c4b95df9631cd163b6a528"
+    },
+    "release-1001": {
+      "client": "d7bbb42d7a967ec8da8403bc6bc14aa684d44a87c6055f1dbc6d535a68fdfdc3",
+      "worker": "647cbc9f4b8e5138c04f64f546519053b3f5665117df230e5f021826a5e95855",
+      "codec": "8234bac2babdaf59419515a7087451c87bec1b07f8c37051dfccf4806700a190",
+      "agent": "ca28fda09bdeea044f9b82095e3af99284e0f2ed8ced4cfd8c37056372d97524",
+      "index": "8d7b3dc516c483c454372246d47edc274766a8b0e7382be4f948124a86adfe3d",
+      "store": "cbca1bfb4970cebc5c41c97345aaeaddfced2b1e23c4b95df9631cd163b6a528"
+    },
+    "release-1010": {
+      "client": "d7bbb42d7a967ec8da8403bc6bc14aa684d44a87c6055f1dbc6d535a68fdfdc3",
+      "worker": "8234bac2babdaf59419515a7087451c87bec1b07f8c37051dfccf4806700a190",
+      "codec": "d7bbb42d7a967ec8da8403bc6bc14aa684d44a87c6055f1dbc6d535a68fdfdc3",
+      "agent": "d7bbb42d7a967ec8da8403bc6bc14aa684d44a87c6055f1dbc6d535a68fdfdc3",
+      "index": "8d7b3dc516c483c454372246d47edc274766a8b0e7382be4f948124a86adfe3d",
+      "store": "8d7b3dc516c483c454372246d47edc274766a8b0e7382be4f948124a86adfe3d"
+    },
+    "release-1011": {
+      "client": "d7bbb42d7a967ec8da8403bc6bc14aa684d44a87c6055f1dbc6d535a68fdfdc3",
+      "worker": "8234bac2babdaf59419515a7087451c87bec1b07f8c37051dfccf4806700a190",
+      "codec": "ca28fda09bdeea044f9b82095e3af99284e0f2ed8ced4cfd8c37056372d97524",
+      "agent": "ca28fda09bdeea044f9b82095e3af99284e0f2ed8ced4cfd8c37056372d97524",
+      "index": "8d7b3dc516c483c454372246d47edc274766a8b0e7382be4f948124a86adfe3d",
+      "store": "8d7b3dc516c483c454372246d47edc274766a8b0e7382be4f948124a86adfe3d"
+    },
+    "release-1100": {
+      "client": "ca28fda09bdeea044f9b82095e3af99284e0f2ed8ced4cfd8c37056372d97524",
+      "worker": "d7bbb42d7a967ec8da8403bc6bc14aa684d44a87c6055f1dbc6d535a68fdfdc3",
+      "codec": "647cbc9f4b8e5138c04f64f546519053b3f5665117df230e5f021826a5e95855",
+      "agent": "d7bbb42d7a967ec8da8403bc6bc14aa684d44a87c6055f1dbc6d535a68fdfdc3",
+      "index": "8d7b3dc516c483c454372246d47edc274766a8b0e7382be4f948124a86adfe3d",
+      "store": "cbca1bfb4970cebc5c41c97345aaeaddfced2b1e23c4b95df9631cd163b6a528"
+    },
+    "release-1101": {
+      "client": "ca28fda09bdeea044f9b82095e3af99284e0f2ed8ced4cfd8c37056372d97524",
+      "worker": "d7bbb42d7a967ec8da8403bc6bc14aa684d44a87c6055f1dbc6d535a68fdfdc3",
+      "codec": "8234bac2babdaf59419515a7087451c87bec1b07f8c37051dfccf4806700a190",
+      "agent": "ca28fda09bdeea044f9b82095e3af99284e0f2ed8ced4cfd8c37056372d97524",
+      "index": "8d7b3dc516c483c454372246d47edc274766a8b0e7382be4f948124a86adfe3d",
+      "store": "cbca1bfb4970cebc5c41c97345aaeaddfced2b1e23c4b95df9631cd163b6a528"
+    },
+    "release-1110": {
+      "client": "ca28fda09bdeea044f9b82095e3af99284e0f2ed8ced4cfd8c37056372d97524",
+      "worker": "ca28fda09bdeea044f9b82095e3af99284e0f2ed8ced4cfd8c37056372d97524",
+      "codec": "d7bbb42d7a967ec8da8403bc6bc14aa684d44a87c6055f1dbc6d535a68fdfdc3",
+      "agent": "d7bbb42d7a967ec8da8403bc6bc14aa684d44a87c6055f1dbc6d535a68fdfdc3",
+      "index": "8d7b3dc516c483c454372246d47edc274766a8b0e7382be4f948124a86adfe3d",
+      "store": "8d7b3dc516c483c454372246d47edc274766a8b0e7382be4f948124a86adfe3d"
+    },
+    "release-1111": {
+      "client": "ca28fda09bdeea044f9b82095e3af99284e0f2ed8ced4cfd8c37056372d97524",
+      "worker": "ca28fda09bdeea044f9b82095e3af99284e0f2ed8ced4cfd8c37056372d97524",
+      "codec": "ca28fda09bdeea044f9b82095e3af99284e0f2ed8ced4cfd8c37056372d97524",
+      "agent": "ca28fda09bdeea044f9b82095e3af99284e0f2ed8ced4cfd8c37056372d97524",
+      "index": "8d7b3dc516c483c454372246d47edc274766a8b0e7382be4f948124a86adfe3d",
+      "store": "8d7b3dc516c483c454372246d47edc274766a8b0e7382be4f948124a86adfe3d"
+    }
+  },
+  "observed": {}
+}

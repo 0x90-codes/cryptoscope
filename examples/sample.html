@@ -1,0 +1,60 @@
+<!doctype html><html lang=en><meta charset=utf-8>
+<meta name=viewport content="width=device-width,initial-scale=1">
+<meta http-equiv=Content-Security-Policy content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'">
+<title>Cryptoscope · Build review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101316;color:#dce2e6;font:14px/1.6 monospace}
+header,nav,summary{display:flex;gap:14px;align-items:center}header{padding:18px 3%;border-bottom:1px solid #30373c;flex-wrap:wrap}
+strong{letter-spacing:2px;color:#88dfc1}input,button{font:inherit;color:inherit;background:#191e22;border:1px solid #354048;border-radius:5px;padding:9px 14px}
+input{flex:1;min-width:150px}button,summary{cursor:pointer}button:hover,button.active,summary:hover{background:#263137}
+main{display:grid;grid-template-columns:225px minmax(0,1fr)}aside{padding:24px 12px}aside button{display:block;width:100%;text-align:left;margin-bottom:6px;overflow-wrap:anywhere}
+article{padding:3vw;max-width:1100px;overflow-wrap:anywhere}h1{font:600 26px monospace;margin:0 0 8px}
+p,small{color:#a5b1ba}details,nav{border-bottom:1px solid #30373c}summary,nav{display:grid;grid-template-columns:1fr 2.3fr 1.2fr;padding:16px 8px}
+nav{color:#95a4ad;font-size:12px;text-transform:uppercase}details p{padding:0 10px 10px}
+.high{color:#ff827e}.medium{color:#ffc473}.none{color:#a5b1ba}code{color:#88dfc1}
+@media(max-width:680px){main{display:block}aside{padding:12px}article{padding:16px}summary,nav{font-size:12px;gap:6px}header{gap:6px}strong{width:100%}}
+</style>
+<header><strong>CRYPTOSCOPE</strong><input type=search placeholder="Filter checks, status or severity" aria-label="Filter checks"><button id=download>Export JSON</button><button id=html>Export HTML</button></header>
+<main><aside></aside><article></article></main>
+<script type="application/json" id="data">[{"target": "fixture.bin", "sha256": "62482ff42e88dfe33c589ac4359f4ba373cb8cfa84c3a4746037a24d2a5f23f5", "size": 34, "format": "opaque", "architecture": null, "needed": null, "schema": 1, "baseline": "tls-client/1", "profile_sha256": "2fe6fa7fcfb362e236beca1c49bb60202afa4c58f8bc3dff14a232a166f0721e", "checks": [{"field": "peer_verification", "expected": true, "declared": true, "state": "match", "severity": "none", "guidance": "Require certificate validation in the build profile."}, {"field": "hostname_verification", "expected": true, "declared": false, "state": "deviation", "severity": "high", "guidance": "Require service identity checks in the client profile."}, {"field": "minimum_tls", "expected": "1.3", "declared": "1.2", "state": "deviation", "severity": "medium", "guidance": "Review compatibility with the project TLS 1.3 baseline."}]}]</script>
+<script>
+const records=JSON.parse(document.getElementById("data").textContent), $=s=>document.querySelector(s);
+let current;
+function add(parent,tag,value,cls=''){
+ const el=document.createElement(tag);el.textContent=value;el.className=cls;parent.append(el);return el
+}
+function worst(r){return ['high','medium'].find(s=>r.checks.some(c=>c.severity===s))||'none'}
+function show(r){
+ current=r;const a=$('article');a.replaceChildren();
+ [...$('aside').children].forEach((b,i)=>b.classList.toggle('active',records[i]===r));
+ add(a,'h1',r.target);add(a,'small',[r.format,r.architecture||'Architecture unknown',r.size+' bytes',r.baseline].join('  /  '));
+ add(a,'p','SHA-256  '+r.sha256);
+ add(a,'p','Direct dependencies  ·  '+(r.needed===null?'Unavailable':r.needed.join(', ')||'None listed'));
+ add(a,'p','Declared settings only. Runtime behavior is unassessed.');
+ const count=s=>r.checks.filter(c=>c.severity===s||c.state===s).length;
+ add(a,'code',count('high')+' high   /   '+count('medium')+' medium   /   '+count('unknown')+' unknown   /   '+count('match')+' matched');
+ const n=add(a,'nav','');for(const t of ['Severity','Setting','Status'])add(n,'span',t);
+ const rank=['high','medium','none'];
+ const rows=r.checks.filter(c=>[c.field,c.state,c.severity].join(' ').includes($('input').value.trim().toLowerCase())).sort((a,b)=>rank.indexOf(a.severity)-rank.indexOf(b.severity));
+ if(!rows.length)add(a,'p','No matching checks.');
+ for(const c of rows){
+  const d=add(a,'details',''),s=add(d,'summary','');
+  add(s,'span',c.severity==='none'?'—':c.severity,c.severity);add(s,'span',c.field);add(s,'span',c.state);
+  add(d,'p','Declared   '+(c.declared??'unknown')+'   /   Expected   '+c.expected);
+  add(d,'p',c.state==='match'?'Matches the declared baseline.':c.state==='unknown'?'Supply this setting in the build profile.':c.guidance);
+ }
+}
+for(const r of records){const b=add($('aside'),'button','');add(b,'span','● ',worst(r));add(b,'span',r.target);b.onclick=()=>show(r)}
+$('input').oninput=()=>show(current);
+function save(body,type,ext){
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([body],{type}));a.download='cryptoscope.'+ext;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+}
+$('#download').onclick=()=>save(JSON.stringify(current,null,2),'application/json','json');
+$('#html').onclick=()=>{
+ const doc=document.documentElement.cloneNode(true);
+ doc.querySelector('article').replaceChildren();doc.querySelector('aside').replaceChildren();
+ doc.querySelector('#data').textContent=JSON.stringify([current]).replaceAll('<','\\u003c');
+ save('<!doctype html>'+doc.outerHTML,'text/html','html')
+};
+show(records[0]);
+</script></html>

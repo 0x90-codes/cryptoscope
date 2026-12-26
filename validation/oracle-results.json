@@ -1,0 +1,32 @@
+[
+  {
+    "missing": 0,
+    "cases": 250,
+    "exact_agreement": 250,
+    "greedy_more_expensive": 86,
+    "partial": 2,
+    "total_optimal_cost": 2544,
+    "total_greedy_cost": 2757,
+    "median_states": 16.0
+  },
+  {
+    "missing": 0.25,
+    "cases": 250,
+    "exact_agreement": 250,
+    "greedy_more_expensive": 134,
+    "partial": 107,
+    "total_optimal_cost": 4983,
+    "total_greedy_cost": 5383,
+    "median_states": 6.0
+  },
+  {
+    "missing": 0.5,
+    "cases": 250,
+    "exact_agreement": 250,
+    "greedy_more_expensive": 58,
+    "partial": 249,
+    "total_optimal_cost": 6744,
+    "total_greedy_cost": 6921,
+    "median_states": 6.0
+  }
+]

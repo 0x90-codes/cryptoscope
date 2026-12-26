@@ -1,0 +1,38 @@
+[
+  {
+    "missing": 0,
+    "failures": 0,
+    "total": 100,
+    "feasible": 99,
+    "improved": 44,
+    "fixed": 907,
+    "adaptive": 802
+  },
+  {
+    "missing": 0,
+    "failures": 1,
+    "total": 100,
+    "feasible": 78,
+    "improved": 66,
+    "fixed": 1473,
+    "adaptive": 1251
+  },
+  {
+    "missing": 0.15,
+    "failures": 0,
+    "total": 100,
+    "feasible": 72,
+    "improved": 40,
+    "fixed": 874,
+    "adaptive": 751
+  },
+  {
+    "missing": 0.15,
+    "failures": 1,
+    "total": 100,
+    "feasible": 20,
+    "improved": 19,
+    "fixed": 455,
+    "adaptive": 357
+  }
+]
