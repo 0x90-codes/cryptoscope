@@ -1,0 +1,50 @@
+{
+  "v1.2.11/example.c": {
+    "url": "https://raw.githubusercontent.com/madler/zlib/v1.2.11/test/example.c",
+    "sha256": "520799662a8286725540d6d5a356efe6f595618e5fe2e591972491d719bd99aa"
+  },
+  "v1.2.11/minigzip.c": {
+    "url": "https://raw.githubusercontent.com/madler/zlib/v1.2.11/test/minigzip.c",
+    "sha256": "91089b21e692797bb6208b2b45eeb90f5f1f1e4f6b67b99dea5676f51b811193"
+  },
+  "v1.2.11/zpipe.c": {
+    "url": "https://raw.githubusercontent.com/madler/zlib/v1.2.11/examples/zpipe.c",
+    "sha256": "68140a82582ede938159630bca0fb13a93b4bf1cb2e85b08943c26242cf8f3a6"
+  },
+  "v1.2.13/example.c": {
+    "url": "https://raw.githubusercontent.com/madler/zlib/v1.2.13/test/example.c",
+    "sha256": "64ae90d60b40a8aec4700e5c4e7a71898ebb92948b7a07f939b3e763cb3e8b35"
+  },
+  "v1.2.13/minigzip.c": {
+    "url": "https://raw.githubusercontent.com/madler/zlib/v1.2.13/test/minigzip.c",
+    "sha256": "f9777d1e8b337573e12daa8091dcf22e88a9b155fc0acad15b8224c377bfe027"
+  },
+  "v1.2.13/zpipe.c": {
+    "url": "https://raw.githubusercontent.com/madler/zlib/v1.2.13/examples/zpipe.c",
+    "sha256": "68140a82582ede938159630bca0fb13a93b4bf1cb2e85b08943c26242cf8f3a6"
+  },
+  "v1.3/example.c": {
+    "url": "https://raw.githubusercontent.com/madler/zlib/v1.3/test/example.c",
+    "sha256": "c0ef1028fc892d575b22e7957fa4efd165d20a64bbea2817cb8024be8bd96ef6"
+  },
+  "v1.3/minigzip.c": {
+    "url": "https://raw.githubusercontent.com/madler/zlib/v1.3/test/minigzip.c",
+    "sha256": "47b685743cf873f46505e4fb4cb95411d04653e496097976859849e60068a054"
+  },
+  "v1.3/zpipe.c": {
+    "url": "https://raw.githubusercontent.com/madler/zlib/v1.3/examples/zpipe.c",
+    "sha256": "68140a82582ede938159630bca0fb13a93b4bf1cb2e85b08943c26242cf8f3a6"
+  },
+  "v1.3.1/example.c": {
+    "url": "https://raw.githubusercontent.com/madler/zlib/v1.3.1/test/example.c",
+    "sha256": "b7aeca68f7585e29ca6572542e0ecbd9c3c9370035ae15152008b3efbd4f84ac"
+  },
+  "v1.3.1/minigzip.c": {
+    "url": "https://raw.githubusercontent.com/madler/zlib/v1.3.1/test/minigzip.c",
+    "sha256": "57e4a1b9bb1bdb59ac9e5ac1dc9132183e8740cec2f6b5c5f2476aac08a2375f"
+  },
+  "v1.3.1/zpipe.c": {
+    "url": "https://raw.githubusercontent.com/madler/zlib/v1.3.1/examples/zpipe.c",
+    "sha256": "68140a82582ede938159630bca0fb13a93b4bf1cb2e85b08943c26242cf8f3a6"
+  }
+}

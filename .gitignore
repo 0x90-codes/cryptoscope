@@ -4,3 +4,6 @@ build/
 dist/
 demo/
 .venv/
+
+upstream/
+*.catalog.json

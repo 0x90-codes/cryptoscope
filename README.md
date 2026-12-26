@@ -1,7 +1,29 @@
 # Cryptoscope
 
-**Identify a software release when evidence is incomplete and a collection can fail.**
+**How much build evidence is enough to identify a software release?**
 
+Cryptoscope compares ELF artifacts and plans which components to collect when build records are incomplete. Its strongest guarantee is conditional on the supplied catalog. It cannot infer an unseen build's provenance from an exact digest.
+
+[Upstream experiment](EXPERIMENT.md) · [Raw measurements](validation/releases.json) · [Planner methods](RESEARCH.md) · [CLI reference](USAGE.md)
+
+### What happened on real source code?
+
+We compiled three upstream example programs from four zlib tags under four GCC profiles. All 48 pairs of repeated builds were byte-identical. A catalog covering all four profiles distinguished **16 of 16** known release/profile combinations with one component. With each profile withheld in turn, it rejected **16 of 16** unseen builds. The first number measures catalog coverage. The second measures transfer.
+
+These programs link to a common host library. They do not establish the version of the installed zlib runtime.
+
+### Try it offline
+
+```sh
+python -m unittest -q
+python -m cryptoscope compare /bin/ls /bin/cat
+python -m cryptoscope sbom /bin/ls --format cyclonedx
+python -m cryptoscope graph /bin/ls /bin/cat --changed libc.so.6
+```
+
+Python 3.11+ on Linux. The test suite also uses GNU readelf and OpenSSH. No compiler, downloaded sources or network access is needed to replay the committed results.
+
+## Planning under missing evidence
 [Research and replication](RESEARCH.md) · [Experiment results](validation/resilience.json) · [Example catalog](examples/releases.json)
 
 A release team has multiple candidate builds. Reading a component costs time, some expected values are missing, and a collection may fail. Which component should the team request first? Which request follows each possible answer?

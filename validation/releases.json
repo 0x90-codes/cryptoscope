@@ -1,0 +1,1273 @@
+{
+  "compiler": "gcc (Debian 14.2.0-19) 14.2.0",
+  "flags": {
+    "debug": [
+      "-O0"
+    ],
+    "release": [
+      "-O2"
+    ],
+    "small": [
+      "-Os"
+    ],
+    "stripped": [
+      "-O2",
+      "-s"
+    ]
+  },
+  "held_out": {
+    "debug": {
+      "v1.2.11": [],
+      "v1.2.13": [],
+      "v1.3": [],
+      "v1.3.1": []
+    },
+    "release": {
+      "v1.2.11": [],
+      "v1.2.13": [],
+      "v1.3": [],
+      "v1.3.1": []
+    },
+    "small": {
+      "v1.2.11": [],
+      "v1.2.13": [],
+      "v1.3": [],
+      "v1.3.1": []
+    },
+    "stripped": {
+      "v1.2.11": [],
+      "v1.2.13": [],
+      "v1.3": [],
+      "v1.3.1": []
+    }
+  },
+  "machine": "x86_64",
+  "records": {
+    "debug": {
+      "v1.2.11": {
+        "example": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "9ff433b388996a19db3b05896a9777d3ff9c4b15306b473c195a1f00af16834b",
+          "size": 22184,
+          "target": "app"
+        },
+        "minigzip": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "b5604b621cf42086e697b0c84c3a7f69c55321bc5cb63af963cd0c52b5f719e8",
+          "size": 17192,
+          "target": "app"
+        },
+        "zpipe": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "ab5655f51c4aaa2f6bc98f66639f3cb49ef7297edc8971db07c6ac53733f3516",
+          "size": 16776,
+          "target": "app"
+        }
+      },
+      "v1.2.13": {
+        "example": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "a68ca0c735b0916aea35231aabb85d3060f17d1b2a1c84d8abe9b41057e2483a",
+          "size": 22184,
+          "target": "app"
+        },
+        "minigzip": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "991baa75d4809c31ab9c3cee3ea29b0fa6e06ae5e933e174b2d85c8a6f605699",
+          "size": 17192,
+          "target": "app"
+        },
+        "zpipe": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "ab5655f51c4aaa2f6bc98f66639f3cb49ef7297edc8971db07c6ac53733f3516",
+          "size": 16776,
+          "target": "app"
+        }
+      },
+      "v1.3": {
+        "example": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "fb32e628f75cb05cb2d845c19ed1fe38f634b3179a3ff118eb2252687661a7f1",
+          "size": 22184,
+          "target": "app"
+        },
+        "minigzip": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "991baa75d4809c31ab9c3cee3ea29b0fa6e06ae5e933e174b2d85c8a6f605699",
+          "size": 17192,
+          "target": "app"
+        },
+        "zpipe": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "ab5655f51c4aaa2f6bc98f66639f3cb49ef7297edc8971db07c6ac53733f3516",
+          "size": 16776,
+          "target": "app"
+        }
+      },
+      "v1.3.1": {
+        "example": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "94f2a7ababc3d5ef2fbb08379d33cf23684e69b1432287e48b4c4a67dcadd6c7",
+          "size": 22184,
+          "target": "app"
+        },
+        "minigzip": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "099d1c6dbed9dfb1a09170422cdfec7d3e954829f42c23b619ff0499494bc095",
+          "size": 17192,
+          "target": "app"
+        },
+        "zpipe": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "ab5655f51c4aaa2f6bc98f66639f3cb49ef7297edc8971db07c6ac53733f3516",
+          "size": 16776,
+          "target": "app"
+        }
+      }
+    },
+    "release": {
+      "v1.2.11": {
+        "example": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "182ee37e0d37a4ffb1ff41606f56af97d7cc67a3832c93408085c3220ce6cfc2",
+          "size": 22080,
+          "target": "app"
+        },
+        "minigzip": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "ec470e02754fa04d9565b1604d879b8a4402520ea6300cea0dab1cc423ff06a5",
+          "size": 17352,
+          "target": "app"
+        },
+        "zpipe": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "78eb8aa0063fac98f22a698d065c4563bc571aac6b966f0deea54fcb8ce92ebc",
+          "size": 16840,
+          "target": "app"
+        }
+      },
+      "v1.2.13": {
+        "example": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "bf777bde93c4798bad1f1902354ca1d3653547b86218237d1142799d49ff1e8b",
+          "size": 22080,
+          "target": "app"
+        },
+        "minigzip": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "8cfffa7a0b0ef50d40ede4c4c4b6c9d08fb2d7958ed329f1b97e66440f09a340",
+          "size": 17352,
+          "target": "app"
+        },
+        "zpipe": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "78eb8aa0063fac98f22a698d065c4563bc571aac6b966f0deea54fcb8ce92ebc",
+          "size": 16840,
+          "target": "app"
+        }
+      },
+      "v1.3": {
+        "example": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "62c9161e6ca08d58fa591173b5f6a0ace404b0ea0c8c3bd222a16ec7213b490b",
+          "size": 22080,
+          "target": "app"
+        },
+        "minigzip": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "8cfffa7a0b0ef50d40ede4c4c4b6c9d08fb2d7958ed329f1b97e66440f09a340",
+          "size": 17352,
+          "target": "app"
+        },
+        "zpipe": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "78eb8aa0063fac98f22a698d065c4563bc571aac6b966f0deea54fcb8ce92ebc",
+          "size": 16840,
+          "target": "app"
+        }
+      },
+      "v1.3.1": {
+        "example": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "d4ba9b1b855bdef98d7b681cc69e87bba1352305b0d050799b575d0862506dec",
+          "size": 17616,
+          "target": "app"
+        },
+        "minigzip": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "d73bdda1a6025b68721baea9f0ca9454f4ac71b05bdbbe88ddbaba1d24f1b739",
+          "size": 17352,
+          "target": "app"
+        },
+        "zpipe": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "78eb8aa0063fac98f22a698d065c4563bc571aac6b966f0deea54fcb8ce92ebc",
+          "size": 16840,
+          "target": "app"
+        }
+      }
+    },
+    "small": {
+      "v1.2.11": {
+        "example": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "8828385a3cb2a1fa7531838b8bf1b3004a93895f41df2112b192d723ec1357cb",
+          "size": 22112,
+          "target": "app"
+        },
+        "minigzip": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "a9a5526c5c688902daa216b2025919a0a05fba57421ad55f2adba4e1c0de5cc5",
+          "size": 17240,
+          "target": "app"
+        },
+        "zpipe": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "56c7d48f068ee225bad50c1b31eecbb1569ce1a09e023943bbc1b8af1aebff95",
+          "size": 16824,
+          "target": "app"
+        }
+      },
+      "v1.2.13": {
+        "example": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "a656e57d9606b470c614bd7834ceff87aab121ddcaaba48f69d41f7db6ec05d0",
+          "size": 22112,
+          "target": "app"
+        },
+        "minigzip": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "0482736084e0afee716b928cef5bd3cbbf769dad99cf9335b84b30442963ea6e",
+          "size": 17240,
+          "target": "app"
+        },
+        "zpipe": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "56c7d48f068ee225bad50c1b31eecbb1569ce1a09e023943bbc1b8af1aebff95",
+          "size": 16824,
+          "target": "app"
+        }
+      },
+      "v1.3": {
+        "example": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "ece625d1db044edeac88b3da992c89bd9ddae2eb998ae1271a163ba1301777d5",
+          "size": 22112,
+          "target": "app"
+        },
+        "minigzip": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "0482736084e0afee716b928cef5bd3cbbf769dad99cf9335b84b30442963ea6e",
+          "size": 17240,
+          "target": "app"
+        },
+        "zpipe": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "56c7d48f068ee225bad50c1b31eecbb1569ce1a09e023943bbc1b8af1aebff95",
+          "size": 16824,
+          "target": "app"
+        }
+      },
+      "v1.3.1": {
+        "example": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "aa8f955a09c8ff12375ab33d8ba3e1c5f2e7bd79ff1b86f2ece680fda642bb74",
+          "size": 17648,
+          "target": "app"
+        },
+        "minigzip": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "a5064161a997813ceb79bcc3b1be6aac4d68c121a3a396351d0f5be51cb0b0d7",
+          "size": 17240,
+          "target": "app"
+        },
+        "zpipe": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "56c7d48f068ee225bad50c1b31eecbb1569ce1a09e023943bbc1b8af1aebff95",
+          "size": 16824,
+          "target": "app"
+        }
+      }
+    },
+    "stripped": {
+      "v1.2.11": {
+        "example": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "15678c618bc33facddb9c9269133f3a86570663758d667115e9cf0001343abdc",
+          "size": 18848,
+          "target": "app"
+        },
+        "minigzip": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "3e392d01ce8ea2855ec296c9c26dda1413b472985e2f224f20a77765a8cf0e7f",
+          "size": 14624,
+          "target": "app"
+        },
+        "zpipe": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "667678e17c3a05dff1cd26e04a38c082a51ea59db3d9b676b2f63847f6a91c9a",
+          "size": 14560,
+          "target": "app"
+        }
+      },
+      "v1.2.13": {
+        "example": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "9826bafdc27bb46725a39bfafd30e77a3a3c739a1077c6c9d832ccf4ddcf8dba",
+          "size": 18848,
+          "target": "app"
+        },
+        "minigzip": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "77b495a7d4698177eb5926248fcb48d4a9895e66ce68a3ef2e9291c04f5d92e9",
+          "size": 14624,
+          "target": "app"
+        },
+        "zpipe": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "667678e17c3a05dff1cd26e04a38c082a51ea59db3d9b676b2f63847f6a91c9a",
+          "size": 14560,
+          "target": "app"
+        }
+      },
+      "v1.3": {
+        "example": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "e5f01772716339e28f4b8cddac3dff44db8ff9efb689e22b72f3aaabf54764ed",
+          "size": 18848,
+          "target": "app"
+        },
+        "minigzip": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "77b495a7d4698177eb5926248fcb48d4a9895e66ce68a3ef2e9291c04f5d92e9",
+          "size": 14624,
+          "target": "app"
+        },
+        "zpipe": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "667678e17c3a05dff1cd26e04a38c082a51ea59db3d9b676b2f63847f6a91c9a",
+          "size": 14560,
+          "target": "app"
+        }
+      },
+      "v1.3.1": {
+        "example": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "b3b5237ddc6fad6d5e5e5d7f9b670a1f02b0b1b667e167350d53b38d6d2cebde",
+          "size": 14752,
+          "target": "app"
+        },
+        "minigzip": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "a7e1477abea66d2f3a543da659c1d6acad57eca7a5eb99d30a0eeb8c3f4f0bb2",
+          "size": 14624,
+          "target": "app"
+        },
+        "zpipe": {
+          "architecture": "x86-64",
+          "format": "ELF",
+          "needed": [
+            "libc.so.6",
+            "libz.so.1"
+          ],
+          "sha256": "667678e17c3a05dff1cd26e04a38c082a51ea59db3d9b676b2f63847f6a91c9a",
+          "size": 14560,
+          "target": "app"
+        }
+      }
+    }
+  },
+  "repeats": [
+    {
+      "component": "example",
+      "digest": "9ff433b388996a19db3b05896a9777d3ff9c4b15306b473c195a1f00af16834b",
+      "identical": true,
+      "profile": "debug",
+      "tag": "v1.2.11"
+    },
+    {
+      "component": "minigzip",
+      "digest": "b5604b621cf42086e697b0c84c3a7f69c55321bc5cb63af963cd0c52b5f719e8",
+      "identical": true,
+      "profile": "debug",
+      "tag": "v1.2.11"
+    },
+    {
+      "component": "zpipe",
+      "digest": "ab5655f51c4aaa2f6bc98f66639f3cb49ef7297edc8971db07c6ac53733f3516",
+      "identical": true,
+      "profile": "debug",
+      "tag": "v1.2.11"
+    },
+    {
+      "component": "example",
+      "digest": "a68ca0c735b0916aea35231aabb85d3060f17d1b2a1c84d8abe9b41057e2483a",
+      "identical": true,
+      "profile": "debug",
+      "tag": "v1.2.13"
+    },
+    {
+      "component": "minigzip",
+      "digest": "991baa75d4809c31ab9c3cee3ea29b0fa6e06ae5e933e174b2d85c8a6f605699",
+      "identical": true,
+      "profile": "debug",
+      "tag": "v1.2.13"
+    },
+    {
+      "component": "zpipe",
+      "digest": "ab5655f51c4aaa2f6bc98f66639f3cb49ef7297edc8971db07c6ac53733f3516",
+      "identical": true,
+      "profile": "debug",
+      "tag": "v1.2.13"
+    },
+    {
+      "component": "example",
+      "digest": "fb32e628f75cb05cb2d845c19ed1fe38f634b3179a3ff118eb2252687661a7f1",
+      "identical": true,
+      "profile": "debug",
+      "tag": "v1.3"
+    },
+    {
+      "component": "minigzip",
+      "digest": "991baa75d4809c31ab9c3cee3ea29b0fa6e06ae5e933e174b2d85c8a6f605699",
+      "identical": true,
+      "profile": "debug",
+      "tag": "v1.3"
+    },
+    {
+      "component": "zpipe",
+      "digest": "ab5655f51c4aaa2f6bc98f66639f3cb49ef7297edc8971db07c6ac53733f3516",
+      "identical": true,
+      "profile": "debug",
+      "tag": "v1.3"
+    },
+    {
+      "component": "example",
+      "digest": "94f2a7ababc3d5ef2fbb08379d33cf23684e69b1432287e48b4c4a67dcadd6c7",
+      "identical": true,
+      "profile": "debug",
+      "tag": "v1.3.1"
+    },
+    {
+      "component": "minigzip",
+      "digest": "099d1c6dbed9dfb1a09170422cdfec7d3e954829f42c23b619ff0499494bc095",
+      "identical": true,
+      "profile": "debug",
+      "tag": "v1.3.1"
+    },
+    {
+      "component": "zpipe",
+      "digest": "ab5655f51c4aaa2f6bc98f66639f3cb49ef7297edc8971db07c6ac53733f3516",
+      "identical": true,
+      "profile": "debug",
+      "tag": "v1.3.1"
+    },
+    {
+      "component": "example",
+      "digest": "182ee37e0d37a4ffb1ff41606f56af97d7cc67a3832c93408085c3220ce6cfc2",
+      "identical": true,
+      "profile": "release",
+      "tag": "v1.2.11"
+    },
+    {
+      "component": "minigzip",
+      "digest": "ec470e02754fa04d9565b1604d879b8a4402520ea6300cea0dab1cc423ff06a5",
+      "identical": true,
+      "profile": "release",
+      "tag": "v1.2.11"
+    },
+    {
+      "component": "zpipe",
+      "digest": "78eb8aa0063fac98f22a698d065c4563bc571aac6b966f0deea54fcb8ce92ebc",
+      "identical": true,
+      "profile": "release",
+      "tag": "v1.2.11"
+    },
+    {
+      "component": "example",
+      "digest": "bf777bde93c4798bad1f1902354ca1d3653547b86218237d1142799d49ff1e8b",
+      "identical": true,
+      "profile": "release",
+      "tag": "v1.2.13"
+    },
+    {
+      "component": "minigzip",
+      "digest": "8cfffa7a0b0ef50d40ede4c4c4b6c9d08fb2d7958ed329f1b97e66440f09a340",
+      "identical": true,
+      "profile": "release",
+      "tag": "v1.2.13"
+    },
+    {
+      "component": "zpipe",
+      "digest": "78eb8aa0063fac98f22a698d065c4563bc571aac6b966f0deea54fcb8ce92ebc",
+      "identical": true,
+      "profile": "release",
+      "tag": "v1.2.13"
+    },
+    {
+      "component": "example",
+      "digest": "62c9161e6ca08d58fa591173b5f6a0ace404b0ea0c8c3bd222a16ec7213b490b",
+      "identical": true,
+      "profile": "release",
+      "tag": "v1.3"
+    },
+    {
+      "component": "minigzip",
+      "digest": "8cfffa7a0b0ef50d40ede4c4c4b6c9d08fb2d7958ed329f1b97e66440f09a340",
+      "identical": true,
+      "profile": "release",
+      "tag": "v1.3"
+    },
+    {
+      "component": "zpipe",
+      "digest": "78eb8aa0063fac98f22a698d065c4563bc571aac6b966f0deea54fcb8ce92ebc",
+      "identical": true,
+      "profile": "release",
+      "tag": "v1.3"
+    },
+    {
+      "component": "example",
+      "digest": "d4ba9b1b855bdef98d7b681cc69e87bba1352305b0d050799b575d0862506dec",
+      "identical": true,
+      "profile": "release",
+      "tag": "v1.3.1"
+    },
+    {
+      "component": "minigzip",
+      "digest": "d73bdda1a6025b68721baea9f0ca9454f4ac71b05bdbbe88ddbaba1d24f1b739",
+      "identical": true,
+      "profile": "release",
+      "tag": "v1.3.1"
+    },
+    {
+      "component": "zpipe",
+      "digest": "78eb8aa0063fac98f22a698d065c4563bc571aac6b966f0deea54fcb8ce92ebc",
+      "identical": true,
+      "profile": "release",
+      "tag": "v1.3.1"
+    },
+    {
+      "component": "example",
+      "digest": "8828385a3cb2a1fa7531838b8bf1b3004a93895f41df2112b192d723ec1357cb",
+      "identical": true,
+      "profile": "small",
+      "tag": "v1.2.11"
+    },
+    {
+      "component": "minigzip",
+      "digest": "a9a5526c5c688902daa216b2025919a0a05fba57421ad55f2adba4e1c0de5cc5",
+      "identical": true,
+      "profile": "small",
+      "tag": "v1.2.11"
+    },
+    {
+      "component": "zpipe",
+      "digest": "56c7d48f068ee225bad50c1b31eecbb1569ce1a09e023943bbc1b8af1aebff95",
+      "identical": true,
+      "profile": "small",
+      "tag": "v1.2.11"
+    },
+    {
+      "component": "example",
+      "digest": "a656e57d9606b470c614bd7834ceff87aab121ddcaaba48f69d41f7db6ec05d0",
+      "identical": true,
+      "profile": "small",
+      "tag": "v1.2.13"
+    },
+    {
+      "component": "minigzip",
+      "digest": "0482736084e0afee716b928cef5bd3cbbf769dad99cf9335b84b30442963ea6e",
+      "identical": true,
+      "profile": "small",
+      "tag": "v1.2.13"
+    },
+    {
+      "component": "zpipe",
+      "digest": "56c7d48f068ee225bad50c1b31eecbb1569ce1a09e023943bbc1b8af1aebff95",
+      "identical": true,
+      "profile": "small",
+      "tag": "v1.2.13"
+    },
+    {
+      "component": "example",
+      "digest": "ece625d1db044edeac88b3da992c89bd9ddae2eb998ae1271a163ba1301777d5",
+      "identical": true,
+      "profile": "small",
+      "tag": "v1.3"
+    },
+    {
+      "component": "minigzip",
+      "digest": "0482736084e0afee716b928cef5bd3cbbf769dad99cf9335b84b30442963ea6e",
+      "identical": true,
+      "profile": "small",
+      "tag": "v1.3"
+    },
+    {
+      "component": "zpipe",
+      "digest": "56c7d48f068ee225bad50c1b31eecbb1569ce1a09e023943bbc1b8af1aebff95",
+      "identical": true,
+      "profile": "small",
+      "tag": "v1.3"
+    },
+    {
+      "component": "example",
+      "digest": "aa8f955a09c8ff12375ab33d8ba3e1c5f2e7bd79ff1b86f2ece680fda642bb74",
+      "identical": true,
+      "profile": "small",
+      "tag": "v1.3.1"
+    },
+    {
+      "component": "minigzip",
+      "digest": "a5064161a997813ceb79bcc3b1be6aac4d68c121a3a396351d0f5be51cb0b0d7",
+      "identical": true,
+      "profile": "small",
+      "tag": "v1.3.1"
+    },
+    {
+      "component": "zpipe",
+      "digest": "56c7d48f068ee225bad50c1b31eecbb1569ce1a09e023943bbc1b8af1aebff95",
+      "identical": true,
+      "profile": "small",
+      "tag": "v1.3.1"
+    },
+    {
+      "component": "example",
+      "digest": "15678c618bc33facddb9c9269133f3a86570663758d667115e9cf0001343abdc",
+      "identical": true,
+      "profile": "stripped",
+      "tag": "v1.2.11"
+    },
+    {
+      "component": "minigzip",
+      "digest": "3e392d01ce8ea2855ec296c9c26dda1413b472985e2f224f20a77765a8cf0e7f",
+      "identical": true,
+      "profile": "stripped",
+      "tag": "v1.2.11"
+    },
+    {
+      "component": "zpipe",
+      "digest": "667678e17c3a05dff1cd26e04a38c082a51ea59db3d9b676b2f63847f6a91c9a",
+      "identical": true,
+      "profile": "stripped",
+      "tag": "v1.2.11"
+    },
+    {
+      "component": "example",
+      "digest": "9826bafdc27bb46725a39bfafd30e77a3a3c739a1077c6c9d832ccf4ddcf8dba",
+      "identical": true,
+      "profile": "stripped",
+      "tag": "v1.2.13"
+    },
+    {
+      "component": "minigzip",
+      "digest": "77b495a7d4698177eb5926248fcb48d4a9895e66ce68a3ef2e9291c04f5d92e9",
+      "identical": true,
+      "profile": "stripped",
+      "tag": "v1.2.13"
+    },
+    {
+      "component": "zpipe",
+      "digest": "667678e17c3a05dff1cd26e04a38c082a51ea59db3d9b676b2f63847f6a91c9a",
+      "identical": true,
+      "profile": "stripped",
+      "tag": "v1.2.13"
+    },
+    {
+      "component": "example",
+      "digest": "e5f01772716339e28f4b8cddac3dff44db8ff9efb689e22b72f3aaabf54764ed",
+      "identical": true,
+      "profile": "stripped",
+      "tag": "v1.3"
+    },
+    {
+      "component": "minigzip",
+      "digest": "77b495a7d4698177eb5926248fcb48d4a9895e66ce68a3ef2e9291c04f5d92e9",
+      "identical": true,
+      "profile": "stripped",
+      "tag": "v1.3"
+    },
+    {
+      "component": "zpipe",
+      "digest": "667678e17c3a05dff1cd26e04a38c082a51ea59db3d9b676b2f63847f6a91c9a",
+      "identical": true,
+      "profile": "stripped",
+      "tag": "v1.3"
+    },
+    {
+      "component": "example",
+      "digest": "b3b5237ddc6fad6d5e5e5d7f9b670a1f02b0b1b667e167350d53b38d6d2cebde",
+      "identical": true,
+      "profile": "stripped",
+      "tag": "v1.3.1"
+    },
+    {
+      "component": "minigzip",
+      "digest": "a7e1477abea66d2f3a543da659c1d6acad57eca7a5eb99d30a0eeb8c3f4f0bb2",
+      "identical": true,
+      "profile": "stripped",
+      "tag": "v1.3.1"
+    },
+    {
+      "component": "zpipe",
+      "digest": "667678e17c3a05dff1cd26e04a38c082a51ea59db3d9b676b2f63847f6a91c9a",
+      "identical": true,
+      "profile": "stripped",
+      "tag": "v1.3.1"
+    }
+  ],
+  "results": {
+    "debug": {
+      "catalog": {
+        "builds": {
+          "v1.2.11": {
+            "example": "9ff433b388996a19db3b05896a9777d3ff9c4b15306b473c195a1f00af16834b",
+            "minigzip": "b5604b621cf42086e697b0c84c3a7f69c55321bc5cb63af963cd0c52b5f719e8",
+            "zpipe": "ab5655f51c4aaa2f6bc98f66639f3cb49ef7297edc8971db07c6ac53733f3516"
+          },
+          "v1.2.13": {
+            "example": "a68ca0c735b0916aea35231aabb85d3060f17d1b2a1c84d8abe9b41057e2483a",
+            "minigzip": "991baa75d4809c31ab9c3cee3ea29b0fa6e06ae5e933e174b2d85c8a6f605699",
+            "zpipe": "ab5655f51c4aaa2f6bc98f66639f3cb49ef7297edc8971db07c6ac53733f3516"
+          },
+          "v1.3": {
+            "example": "fb32e628f75cb05cb2d845c19ed1fe38f634b3179a3ff118eb2252687661a7f1",
+            "minigzip": "991baa75d4809c31ab9c3cee3ea29b0fa6e06ae5e933e174b2d85c8a6f605699",
+            "zpipe": "ab5655f51c4aaa2f6bc98f66639f3cb49ef7297edc8971db07c6ac53733f3516"
+          },
+          "v1.3.1": {
+            "example": "94f2a7ababc3d5ef2fbb08379d33cf23684e69b1432287e48b4c4a67dcadd6c7",
+            "minigzip": "099d1c6dbed9dfb1a09170422cdfec7d3e954829f42c23b619ff0499494bc095",
+            "zpipe": "ab5655f51c4aaa2f6bc98f66639f3cb49ef7297edc8971db07c6ac53733f3516"
+          }
+        },
+        "costs": {
+          "example": 1,
+          "minigzip": 1,
+          "zpipe": 1
+        },
+        "observed": {}
+      },
+      "fields": [
+        "example"
+      ],
+      "loss_costs": [
+        1,
+        null
+      ],
+      "transfer": {
+        "debug": {
+          "ambiguous": 0,
+          "correct": 4,
+          "rejected": 0,
+          "wrong": 0
+        },
+        "release": {
+          "ambiguous": 0,
+          "correct": 0,
+          "rejected": 4,
+          "wrong": 0
+        },
+        "small": {
+          "ambiguous": 0,
+          "correct": 0,
+          "rejected": 4,
+          "wrong": 0
+        },
+        "stripped": {
+          "ambiguous": 0,
+          "correct": 0,
+          "rejected": 4,
+          "wrong": 0
+        }
+      },
+      "unresolved": []
+    },
+    "release": {
+      "catalog": {
+        "builds": {
+          "v1.2.11": {
+            "example": "182ee37e0d37a4ffb1ff41606f56af97d7cc67a3832c93408085c3220ce6cfc2",
+            "minigzip": "ec470e02754fa04d9565b1604d879b8a4402520ea6300cea0dab1cc423ff06a5",
+            "zpipe": "78eb8aa0063fac98f22a698d065c4563bc571aac6b966f0deea54fcb8ce92ebc"
+          },
+          "v1.2.13": {
+            "example": "bf777bde93c4798bad1f1902354ca1d3653547b86218237d1142799d49ff1e8b",
+            "minigzip": "8cfffa7a0b0ef50d40ede4c4c4b6c9d08fb2d7958ed329f1b97e66440f09a340",
+            "zpipe": "78eb8aa0063fac98f22a698d065c4563bc571aac6b966f0deea54fcb8ce92ebc"
+          },
+          "v1.3": {
+            "example": "62c9161e6ca08d58fa591173b5f6a0ace404b0ea0c8c3bd222a16ec7213b490b",
+            "minigzip": "8cfffa7a0b0ef50d40ede4c4c4b6c9d08fb2d7958ed329f1b97e66440f09a340",
+            "zpipe": "78eb8aa0063fac98f22a698d065c4563bc571aac6b966f0deea54fcb8ce92ebc"
+          },
+          "v1.3.1": {
+            "example": "d4ba9b1b855bdef98d7b681cc69e87bba1352305b0d050799b575d0862506dec",
+            "minigzip": "d73bdda1a6025b68721baea9f0ca9454f4ac71b05bdbbe88ddbaba1d24f1b739",
+            "zpipe": "78eb8aa0063fac98f22a698d065c4563bc571aac6b966f0deea54fcb8ce92ebc"
+          }
+        },
+        "costs": {
+          "example": 1,
+          "minigzip": 1,
+          "zpipe": 1
+        },
+        "observed": {}
+      },
+      "fields": [
+        "example"
+      ],
+      "loss_costs": [
+        1,
+        null
+      ],
+      "transfer": {
+        "debug": {
+          "ambiguous": 0,
+          "correct": 0,
+          "rejected": 4,
+          "wrong": 0
+        },
+        "release": {
+          "ambiguous": 0,
+          "correct": 4,
+          "rejected": 0,
+          "wrong": 0
+        },
+        "small": {
+          "ambiguous": 0,
+          "correct": 0,
+          "rejected": 4,
+          "wrong": 0
+        },
+        "stripped": {
+          "ambiguous": 0,
+          "correct": 0,
+          "rejected": 4,
+          "wrong": 0
+        }
+      },
+      "unresolved": []
+    },
+    "small": {
+      "catalog": {
+        "builds": {
+          "v1.2.11": {
+            "example": "8828385a3cb2a1fa7531838b8bf1b3004a93895f41df2112b192d723ec1357cb",
+            "minigzip": "a9a5526c5c688902daa216b2025919a0a05fba57421ad55f2adba4e1c0de5cc5",
+            "zpipe": "56c7d48f068ee225bad50c1b31eecbb1569ce1a09e023943bbc1b8af1aebff95"
+          },
+          "v1.2.13": {
+            "example": "a656e57d9606b470c614bd7834ceff87aab121ddcaaba48f69d41f7db6ec05d0",
+            "minigzip": "0482736084e0afee716b928cef5bd3cbbf769dad99cf9335b84b30442963ea6e",
+            "zpipe": "56c7d48f068ee225bad50c1b31eecbb1569ce1a09e023943bbc1b8af1aebff95"
+          },
+          "v1.3": {
+            "example": "ece625d1db044edeac88b3da992c89bd9ddae2eb998ae1271a163ba1301777d5",
+            "minigzip": "0482736084e0afee716b928cef5bd3cbbf769dad99cf9335b84b30442963ea6e",
+            "zpipe": "56c7d48f068ee225bad50c1b31eecbb1569ce1a09e023943bbc1b8af1aebff95"
+          },
+          "v1.3.1": {
+            "example": "aa8f955a09c8ff12375ab33d8ba3e1c5f2e7bd79ff1b86f2ece680fda642bb74",
+            "minigzip": "a5064161a997813ceb79bcc3b1be6aac4d68c121a3a396351d0f5be51cb0b0d7",
+            "zpipe": "56c7d48f068ee225bad50c1b31eecbb1569ce1a09e023943bbc1b8af1aebff95"
+          }
+        },
+        "costs": {
+          "example": 1,
+          "minigzip": 1,
+          "zpipe": 1
+        },
+        "observed": {}
+      },
+      "fields": [
+        "example"
+      ],
+      "loss_costs": [
+        1,
+        null
+      ],
+      "transfer": {
+        "debug": {
+          "ambiguous": 0,
+          "correct": 0,
+          "rejected": 4,
+          "wrong": 0
+        },
+        "release": {
+          "ambiguous": 0,
+          "correct": 0,
+          "rejected": 4,
+          "wrong": 0
+        },
+        "small": {
+          "ambiguous": 0,
+          "correct": 4,
+          "rejected": 0,
+          "wrong": 0
+        },
+        "stripped": {
+          "ambiguous": 0,
+          "correct": 0,
+          "rejected": 4,
+          "wrong": 0
+        }
+      },
+      "unresolved": []
+    },
+    "stripped": {
+      "catalog": {
+        "builds": {
+          "v1.2.11": {
+            "example": "15678c618bc33facddb9c9269133f3a86570663758d667115e9cf0001343abdc",
+            "minigzip": "3e392d01ce8ea2855ec296c9c26dda1413b472985e2f224f20a77765a8cf0e7f",
+            "zpipe": "667678e17c3a05dff1cd26e04a38c082a51ea59db3d9b676b2f63847f6a91c9a"
+          },
+          "v1.2.13": {
+            "example": "9826bafdc27bb46725a39bfafd30e77a3a3c739a1077c6c9d832ccf4ddcf8dba",
+            "minigzip": "77b495a7d4698177eb5926248fcb48d4a9895e66ce68a3ef2e9291c04f5d92e9",
+            "zpipe": "667678e17c3a05dff1cd26e04a38c082a51ea59db3d9b676b2f63847f6a91c9a"
+          },
+          "v1.3": {
+            "example": "e5f01772716339e28f4b8cddac3dff44db8ff9efb689e22b72f3aaabf54764ed",
+            "minigzip": "77b495a7d4698177eb5926248fcb48d4a9895e66ce68a3ef2e9291c04f5d92e9",
+            "zpipe": "667678e17c3a05dff1cd26e04a38c082a51ea59db3d9b676b2f63847f6a91c9a"
+          },
+          "v1.3.1": {
+            "example": "b3b5237ddc6fad6d5e5e5d7f9b670a1f02b0b1b667e167350d53b38d6d2cebde",
+            "minigzip": "a7e1477abea66d2f3a543da659c1d6acad57eca7a5eb99d30a0eeb8c3f4f0bb2",
+            "zpipe": "667678e17c3a05dff1cd26e04a38c082a51ea59db3d9b676b2f63847f6a91c9a"
+          }
+        },
+        "costs": {
+          "example": 1,
+          "minigzip": 1,
+          "zpipe": 1
+        },
+        "observed": {}
+      },
+      "fields": [
+        "example"
+      ],
+      "loss_costs": [
+        1,
+        null
+      ],
+      "transfer": {
+        "debug": {
+          "ambiguous": 0,
+          "correct": 0,
+          "rejected": 4,
+          "wrong": 0
+        },
+        "release": {
+          "ambiguous": 0,
+          "correct": 0,
+          "rejected": 4,
+          "wrong": 0
+        },
+        "small": {
+          "ambiguous": 0,
+          "correct": 0,
+          "rejected": 4,
+          "wrong": 0
+        },
+        "stripped": {
+          "ambiguous": 0,
+          "correct": 4,
+          "rejected": 0,
+          "wrong": 0
+        }
+      },
+      "unresolved": []
+    }
+  },
+  "variants": {
+    "0": {
+      "conflicts": [],
+      "replayed": 16,
+      "selected": [
+        "example"
+      ]
+    },
+    "1": {
+      "conflicts": [
+        [
+          [
+            "v1.2.13",
+            "debug"
+          ],
+          [
+            "v1.3",
+            "debug"
+          ]
+        ],
+        [
+          [
+            "v1.2.13",
+            "release"
+          ],
+          [
+            "v1.3",
+            "release"
+          ]
+        ],
+        [
+          [
+            "v1.2.13",
+            "small"
+          ],
+          [
+            "v1.3",
+            "small"
+          ]
+        ],
+        [
+          [
+            "v1.2.13",
+            "stripped"
+          ],
+          [
+            "v1.3",
+            "stripped"
+          ]
+        ]
+      ],
+      "selected": null
+    }
+  }
+}

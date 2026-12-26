@@ -3,6 +3,8 @@ import hashlib
 import json
 import os
 import tempfile
+import subprocess
+from .commands import register
 from pathlib import Path
 from http.server import BaseHTTPRequestHandler, HTTPServer
 
@@ -64,8 +66,13 @@ def main():
     policy = commands.add_parser('adapt', help='Minimize worst-case collection cost')
     policy.add_argument('catalog', type=Path)
     policy.add_argument('--failures', type=int, choices=(0,1), default=0)
+    register(commands)
     args = parser.parse_args()
     try:
+        if hasattr(args, 'run'):
+            result = args.run(args)
+            print(json.dumps(result, indent=2))
+            return int(bool(result.get('conflicts')))
         if args.action == 'adapt':
             result = adaptive(load_catalog(args.catalog), args.failures)
             print(json.dumps(result, indent=2))
@@ -101,7 +108,7 @@ def main():
             if any(args.out.resolve() == p.resolve() for p in args.inputs):
                 raise ValueError('Output would replace report input')
             publish(args.out.parent, {args.out.name: page})
-    except (OSError, ValueError, RecursionError) as error:
+    except (OSError, ValueError, RecursionError, subprocess.TimeoutExpired) as error:
         parser.error(str(error))
     return 0
 

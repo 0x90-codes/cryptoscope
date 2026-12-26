@@ -35,3 +35,13 @@ jobs:
           python examples/demo.py
           python -m cryptoscope scan demo/fixture.bin --profile demo/profile.json --out demo/report
           python -m validation.browser
+  upstream:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    strategy:
+      matrix:
+        cc: [gcc, clang]
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: python3 -m validation.releases "$RUNNER_TEMP/upstream" --download --cc ${{ matrix.cc }} > measurements.json
+      - run: python3 -c "import json; d=json.load(open('measurements.json')); assert len(d['repeats'])==48 and all(t['identical'] for t in d['repeats']); print(d['variants'],d['held_out'])"
